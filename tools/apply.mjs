@@ -10,7 +10,17 @@
 //
 // Exit codes: 0 ok, 1 check failed / patch incomplete, 2 usage or environment error.
 
-import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, unlinkSync, writeFileSync } from 'node:fs';
+import {
+  copyFileSync,
+  existsSync,
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  renameSync,
+  statSync,
+  unlinkSync,
+  writeFileSync,
+} from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
 import { dirname, join, relative, resolve, sep } from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -115,6 +125,27 @@ function applyOverrides(text, overrides) {
     out = out.replace(insertion.anchor, insertion.insert);
   }
   return out;
+}
+
+/**
+ * Replace a plugin file without writing through a hard link.
+ *
+ * pnpm (and hoisted profiles in particular) hard-links store files into
+ * `node_modules`: the plugin file and the store copy share one inode. A plain
+ * write would therefore also rewrite the store copy, so every later install of
+ * dsh-pet from that store would silently come out half-translated, and pnpm's
+ * integrity check would have to repair it. Writing a temp file and swapping it
+ * in gives the package an inode of its own and leaves the store pristine.
+ */
+function writeDetached(target, text) {
+  const tmp = `${target}.dsh-pet-ru-${process.pid}.tmp`;
+  writeFileSync(tmp, text, 'utf8');
+  try {
+    unlinkSync(target);
+  } catch {
+    /* target already gone: rename below still works */
+  }
+  renameSync(tmp, target);
 }
 
 function patchJsFile(rel, text, catalog, report) {
@@ -256,7 +287,7 @@ function main() {
       const saved = join(backup, rel);
       mkdirSync(dirname(saved), { recursive: true });
       copyFileSync(target, saved);
-      writeFileSync(target, text, 'utf8');
+      writeDetached(target, text);
       changed += 1;
     }
     mkdirSync(backup, { recursive: true });
@@ -311,7 +342,7 @@ function restore(args, plugin) {
   for (const rel of walk(latest)) {
     if (rel === 'manifest.json') continue;
     const target = join(plugin, rel);
-    copyFileSync(join(latest, rel), target);
+    writeDetached(target, readFileSync(join(latest, rel), 'utf8'));
     restored += 1;
   }
   console.log(`restored ${restored} file(s) from ${latest}`);

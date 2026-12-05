@@ -18,7 +18,7 @@ jobs:
           node -e "JSON.parse(require('fs').readFileSync('catalog/strings.json','utf8'))"
           node -e "JSON.parse(require('fs').readFileSync('catalog/overrides.json','utf8'))"
       - name: tools parse
-        run: node --check tools/apply.mjs && node --check tools/lib/scan.mjs && node --check tools/lib/patch.mjs
+        run: node --check tools/apply.mjs && node --check tools/lib/scan.mjs && node --check tools/lib/patch.mjs && node --check tools/test-hardlinks.mjs
 
   coverage:
     runs-on: ubuntu-latest
@@ -43,3 +43,5 @@ jobs:
           node tools/apply.mjs --plugin /tmp/pkg/package --backup-dir /tmp/backups
           node tools/apply.mjs --plugin /tmp/pkg/package --restore --backup-dir /tmp/backups
           node tools/apply.mjs --plugin /tmp/pkg/package --check
+      - name: patching never rewrites the pnpm store
+        run: node tools/test-hardlinks.mjs /tmp/pkg/package
