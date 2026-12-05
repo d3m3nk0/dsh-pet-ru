@@ -55,6 +55,18 @@ node tools/apply.mjs
 node tools/apply.mjs --plugin "$env:USERPROFILE\.dsh\profiles\desktop\node_modules\dsh-pet"
 ```
 
+### Готовые файлы (без Node)
+
+В [релизе ru-0.4.12](https://github.com/d3m3nk0/dsh-pet-ru/releases/tag/ru-0.4.12) лежат архивы
+`dsh-pet-0.4.10-ru-files.zip` и `dsh-pet-0.4.12-ru-files.zip` — те самые переведённые файлы.
+Распакуйте архив в папку плагина с заменой:
+
+```powershell
+Expand-Archive .\dsh-pet-0.4.10-ru-files.zip -DestinationPath "$env:USERPROFILE\.dsh\profiles\desktop\node_modules\dsh-pet" -Force
+```
+
+Версия архива должна совпадать с установленной версией dsh-pet — иначе строки могут не совпасть.
+
 ## После обновления dsh-pet
 
 dsh-pet обновляется сам и при обновлении перезаписывает файлы пакета — перевод при этом
