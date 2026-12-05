@@ -1,0 +1,45 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: catalog parses
+        run: |
+          node -e "JSON.parse(require('fs').readFileSync('catalog/strings.json','utf8'))"
+          node -e "JSON.parse(require('fs').readFileSync('catalog/overrides.json','utf8'))"
+      - name: tools parse
+        run: node --check tools/apply.mjs && node --check tools/lib/scan.mjs && node --check tools/lib/patch.mjs
+
+  coverage:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        version: ["0.4.10", "0.4.11", "0.4.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: download dsh-pet ${{ matrix.version }}
+        run: |
+          mkdir -p /tmp/dl /tmp/pkg
+          npm pack "dsh-pet@${{ matrix.version }}" --pack-destination /tmp/dl
+          tar -xzf "/tmp/dl/dsh-pet-${{ matrix.version }}.tgz" -C /tmp/pkg
+      - name: every string is translated
+        run: node tools/apply.mjs --plugin /tmp/pkg/package --check
+      - name: apply and restore round-trip
+        run: |
+          node tools/apply.mjs --plugin /tmp/pkg/package --backup-dir /tmp/backups
+          node tools/apply.mjs --plugin /tmp/pkg/package --restore --backup-dir /tmp/backups
+          node tools/apply.mjs --plugin /tmp/pkg/package --check

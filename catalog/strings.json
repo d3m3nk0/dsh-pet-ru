@@ -1,0 +1,3577 @@
+{
+ "baseVersion": "0.4.12",
+ "entries": [
+  [
+   "dsh-pet: 对话响应非法",
+   "dsh-pet: некорректный ответ чата"
+  ],
+  [
+   "这个文件读不出来",
+   "Не удалось прочитать файл"
+  ],
+  [
+   "这个文件解不出图片",
+   "Не удалось получить картинку из файла"
+  ],
+  [
+   "无法压到预算内",
+   "Не удалось уложиться в лимит"
+  ],
+  [
+   "不是可发送的图片",
+   "Это изображение нельзя отправить"
+  ],
+  [
+   "宠",
+   "Питомец"
+  ],
+  [
+   " 键",
+   " клавиша"
+  ],
+  [
+   "仅网页",
+   "Только веб"
+  ],
+  [
+   "仅桌面",
+   "Только десктоп"
+  ],
+  [
+   "两者",
+   "Везде"
+  ],
+  [
+   "都不",
+   "Нигде"
+  ],
+  [
+   "显示位置",
+   "Где показывать"
+  ],
+  [
+   "更多",
+   "Ещё"
+  ],
+  [
+   "余额档位",
+   "Уровень баланса"
+  ],
+  [
+   "碎碎念",
+   "Болтовня"
+  ],
+  [
+   "工作状态",
+   "Рабочий статус"
+  ],
+  [
+   "待机",
+   "Ожидание"
+  ],
+  [
+   "转向",
+   "Поворот"
+  ],
+  [
+   "拖拽",
+   "Перетаскивание"
+  ],
+  [
+   "点击回应",
+   "Реакция на клик"
+  ],
+  [
+   "移动",
+   "Движение"
+  ],
+  [
+   "动作",
+   "Действия"
+  ],
+  [
+   "纳入对话的配图",
+   "Картинки в чате"
+  ],
+  [
+   "其他",
+   "Другое"
+  ],
+  [
+   "配图",
+   "Картинка"
+  ],
+  [
+   "余额 ",
+   "Баланс "
+  ],
+  [
+   "余额（",
+   "Баланс ("
+  ],
+  [
+   "峰",
+   "пик"
+  ],
+  [
+   "谷",
+   "вне пика"
+  ],
+  [
+   "）",
+   ") "
+  ],
+  [
+   "积分数据不可用",
+   "Данные о баллах недоступны"
+  ],
+  [
+   "周",
+   "Неделя"
+  ],
+  [
+   "月",
+   "Месяц"
+  ],
+  [
+   "已重置",
+   "Сброшено"
+  ],
+  [
+   " 天",
+   " дн."
+  ],
+  [
+   " 小时",
+   " ч"
+  ],
+  [
+   "重置时间未知",
+   "Время сброса неизвестно"
+  ],
+  [
+   "重置",
+   " до сброса"
+  ],
+  [
+   "额度数据不可用",
+   "Данные о квоте недоступны"
+  ],
+  [
+   "额度已用 ",
+   ": использовано "
+  ],
+  [
+   " 入",
+   " вх."
+  ],
+  [
+   " 出",
+   " исх."
+  ],
+  [
+   "本期 ",
+   "За период "
+  ],
+  [
+   " 次",
+   " раз"
+  ],
+  [
+   "当前服务商暂不支持余额查询",
+   "Этот провайдер пока не поддерживает проверку баланса"
+  ],
+  [
+   "当前服务商：",
+   "Текущий провайдер: "
+  ],
+  [
+   "缺少余额查询凭证",
+   "Нет учётных данных для проверки баланса"
+  ],
+  [
+   "余额查询失败",
+   "Не удалось проверить баланс"
+  ],
+  [
+   "\\\"ShangshouSoftCandy\\\",\\\"Yuanti SC\\\",\\\"YouYuan\\\",\\\"幼圆\\\",\\\"Comic Sans MS\\\",\\\"PingFang SC\\\",\\\"Microsoft YaHei\\\",sans-serif",
+   "\"ShangshouSoftCandy\",\"Yuanti SC\",\"YouYuan\",\"幼圆\",\"Comic Sans MS\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif"
+  ],
+  [
+   "当前对话未配置模型，碎碎念不可用",
+   "В текущем чате не настроена модель, болтовня недоступна"
+  ],
+  [
+   "碎碎念生成失败",
+   "Не удалось сгенерировать болтовню"
+  ],
+  [
+   "：",
+   ": "
+  ],
+  [
+   "天气",
+   "Погода"
+  ],
+  [
+   "暂时查不到天气",
+   "Пока не удаётся узнать погоду"
+  ],
+  [
+   "体感",
+   "Ощущается"
+  ],
+  [
+   "湿度",
+   "Влажность"
+  ],
+  [
+   "风速",
+   "Ветер"
+  ],
+  [
+   "观测 ",
+   "Измерено "
+  ],
+  [
+   "请求失败（HTTP ${response.status}）",
+   "Запрос не выполнен (HTTP ${response.status})"
+  ],
+  [
+   "响应不是 JSON",
+   "Ответ не является JSON"
+  ],
+  [
+   "请求被拒绝",
+   "Запрос отклонён"
+  ],
+  [
+   "连不上桌宠服务：",
+   "Не удаётся подключиться к сервису питомца: "
+  ],
+  [
+   "响应里没有有效的待办",
+   "В ответе нет корректных задач"
+  ],
+  [
+   "周日",
+   "Воскресенье"
+  ],
+  [
+   "周一",
+   "Понедельник"
+  ],
+  [
+   "周二",
+   "Вторник"
+  ],
+  [
+   "周三",
+   "Среда"
+  ],
+  [
+   "周四",
+   "Четверг"
+  ],
+  [
+   "周五",
+   "Пятница"
+  ],
+  [
+   "周六",
+   "Суббота"
+  ],
+  [
+   "${minutes}分钟",
+   "${minutes} мин"
+  ],
+  [
+   "${hours}小时",
+   "${hours} ч"
+  ],
+  [
+   "${Math.max(1, Math.round(hours / 24))}天",
+   "${Math.max(1, Math.round(hours / 24))} дн."
+  ],
+  [
+   "无期限",
+   "Бессрочно"
+  ],
+  [
+   "今天 ${clock}",
+   "Сегодня ${clock}"
+  ],
+  [
+   "明天 ${clock}",
+   "Завтра ${clock}"
+  ],
+  [
+   "后天 ${clock}",
+   "Послезавтра ${clock}"
+  ],
+  [
+   "${due.getMonth() + 1}月${due.getDate()}日 ${clock}",
+   "${due.getDate()}.${due.getMonth() + 1} ${clock}"
+  ],
+  [
+   "已逾期${spanText(now - dueAt)}",
+   "Просрочено на ${spanText(now - dueAt)}"
+  ],
+  [
+   "还剩${spanText(dueAt - now)}",
+   "Осталось ${spanText(dueAt - now)}"
+  ],
+  [
+   "已完成",
+   "Выполнено"
+  ],
+  [
+   "已完成 · ${dueLabel(todo.dueAt, now)}",
+   "Выполнено · ${dueLabel(todo.dueAt, now)}"
+  ],
+  [
+   "一",
+   "Пн"
+  ],
+  [
+   "二",
+   "Вт"
+  ],
+  [
+   "三",
+   "Ср"
+  ],
+  [
+   "四",
+   "Чт"
+  ],
+  [
+   "五",
+   "Пт"
+  ],
+  [
+   "六",
+   "Сб"
+  ],
+  [
+   "日",
+   "Вс"
+  ],
+  [
+   "提醒时间（可选）",
+   "Время напоминания (необязательно)"
+  ],
+  [
+   "选择提醒时间",
+   "Выбрать время напоминания"
+  ],
+  [
+   "上个月",
+   "Предыдущий месяц"
+  ],
+  [
+   "下个月",
+   "Следующий месяц"
+  ],
+  [
+   "今天",
+   "Сегодня"
+  ],
+  [
+   "清除",
+   "Очистить"
+  ],
+  [
+   "选择小时",
+   "Выбрать часы"
+  ],
+  [
+   "选择分钟",
+   "Выбрать минуты"
+  ],
+  [
+   "完成",
+   "Готово"
+  ],
+  [
+   "${date.getMonth() + 1}月${date.getDate()}日",
+   "${date.getDate()}.${date.getMonth() + 1}"
+  ],
+  [
+   "${value} ${isHour ? \"时\" : \"分\"}",
+   "${value} ${isHour ? \"ч\" : \"мин\"}"
+  ],
+  [
+   "${state.view.getFullYear()}年${state.view.getMonth() + 1}月",
+   "${state.view.getMonth() + 1}.${state.view.getFullYear()}"
+  ],
+  [
+   "还没有待办。记一件要做的事，到点我会提醒你～",
+   "Пока задач нет. Запиши, что нужно сделать, — я напомню вовремя～"
+  ],
+  [
+   "待办事项",
+   "Список задач"
+  ],
+  [
+   "0 项未完成",
+   "Осталось: 0"
+  ],
+  [
+   "关闭待办面板",
+   "Закрыть панель задач"
+  ],
+  [
+   "记一件要做的事…",
+   "Записать, что нужно сделать…"
+  ],
+  [
+   "待办内容",
+   "Текст задачи"
+  ],
+  [
+   "添加",
+   "Добавить"
+  ],
+  [
+   "离到期越近，我会提醒得越勤快～",
+   "Чем ближе срок, тем чаще я буду напоминать～"
+  ],
+  [
+   "${pending} 项未完成",
+   "Осталось: ${pending}"
+  ],
+  [
+   "标记未完成：",
+   "Отметить как невыполненное: "
+  ],
+  [
+   "标记完成：",
+   "Отметить как выполненное: "
+  ],
+  [
+   "删除：",
+   "Удалить: "
+  ],
+  [
+   "确认",
+   "Подтвердить"
+  ],
+  [
+   "清单加载失败，关掉面板再开一次试试",
+   "Не удалось загрузить список. Закрой панель и открой снова"
+  ],
+  [
+   "这个时间已经过去了，换一个吧",
+   "Это время уже прошло, выбери другое"
+  ],
+  [
+   "加载中…",
+   "Загрузка…"
+  ],
+  [
+   "对话完成",
+   "Чат завершён"
+  ],
+  [
+   "生成失败",
+   "Ошибка генерации"
+  ],
+  [
+   "输出被截断",
+   "Вывод обрезан"
+  ],
+  [
+   "已达到输出 token 上限",
+   "Достигнут лимит токенов вывода"
+  ],
+  [
+   "正在申请权限",
+   "Запрос разрешения"
+  ],
+  [
+   "工具「",
+   "Инструмент «"
+  ],
+  [
+   "」",
+   "»"
+  ],
+  [
+   "模型在等你回答",
+   "Модель ждёт ответа"
+  ],
+  [
+   "权限未授予（",
+   "Разрешение не выдано ("
+  ],
+  [
+   "、",
+   ", "
+  ],
+  [
+   "${option.name}（${option.tag}）",
+   "${option.name} (${option.tag})"
+  ],
+  [
+   "测试通知",
+   "Тестовое уведомление"
+  ],
+  [
+   "【dsh-pet】系统通知已就绪。",
+   "【dsh-pet】Системные уведомления готовы."
+  ],
+  [
+   "浏览器不支持缩放这张图",
+   "Браузер не поддерживает масштабирование этого изображения"
+  ],
+  [
+   "上传失败（HTTP ",
+   "Не удалось загрузить (HTTP "
+  ],
+  [
+   "上传失败",
+   "Не удалось загрузить"
+  ],
+  [
+   "M 键",
+   "клавиша M"
+  ],
+  [
+   "L 键",
+   "клавиша L"
+  ],
+  [
+   "S 键",
+   "клавиша S"
+  ],
+  [
+   "Z 键",
+   "Клавиша Z"
+  ],
+  [
+   "D 键",
+   "Клавиша D"
+  ],
+  [
+   "」未注册",
+   "» не зарегистрирована"
+  ],
+  [
+   "pet-display 被拒：",
+   "pet-display отклонён: "
+  ],
+  [
+   "失败 pet=",
+   " — ошибка, pet="
+  ],
+  [
+   "异常 pet=",
+   " — сбой, pet="
+  ],
+  [
+   "睡觉",
+   "спать"
+  ],
+  [
+   "起来",
+   "встать"
+  ],
+  [
+   "余额刷新动作",
+   "обновление баланса"
+  ],
+  [
+   "天气查询动作",
+   "запрос погоды"
+  ],
+  [
+   "碎碎念手动触发",
+   "болтовня вручную"
+  ],
+  [
+   "睡觉 -> [",
+   "спать -> ["
+  ],
+  [
+   "入睡被打断：不播起来",
+   "засыпание прервано: не проигрывать «встать»"
+  ],
+  [
+   "醒来 -> [",
+   "пробуждение -> ["
+  ],
+  [
+   "互动结束恢复状态动画: ",
+   "взаимодействие закончилось, возвращаю анимацию статуса: "
+  ],
+  [
+   "移动进行中(不重播)",
+   "перемещение идёт (без повтора)"
+  ],
+  [
+   " （不联动动画）",
+   " (без анимации)"
+  ],
+  [
+   " 「",
+   " «"
+  ],
+  [
+   "（已释放本次切换）",
+   "(переключение отменено)"
+  ],
+  [
+   " workStatus 档内轮换: ",
+   " workStatus: ротация в наборе: "
+  ],
+  [
+   " workStatus 循环续播: ",
+   " workStatus: повтор цикла: "
+  ],
+  [
+   " 事件动画播完 ended anim=",
+   " анимация события доиграла, ended anim="
+  ],
+  [
+   "速度 ",
+   "Скорость "
+  ],
+  [
+   " · 大小 ",
+   " · Размер "
+  ],
+  [
+   "识别响应不是 JSON",
+   "ответ распознавания — не JSON"
+  ],
+  [
+   "当前地址不支持录音：用 https 或 localhost 打开才有麦克风",
+   "По этому адресу запись недоступна: микрофон работает только через https или localhost"
+  ],
+  [
+   "这个入口没有接上识别地址",
+   "К этому входу не подключён адрес распознавания"
+  ],
+  [
+   "这个宿主没开语音识别",
+   "В этом хосте не включено распознавание речи"
+  ],
+  [
+   "音频没通过宿主校验",
+   "Аудио не прошло проверку хостом"
+  ],
+  [
+   "识别请求失败：",
+   "Запрос распознавания не удался: "
+  ],
+  [
+   "识别失败：",
+   "Не удалось распознать: "
+  ],
+  [
+   "未知原因",
+   "неизвестная причина"
+  ],
+  [
+   "识别中…",
+   "Распознаю…"
+  ],
+  [
+   "没录到声音",
+   "Звук не записан"
+  ],
+  [
+   "没听到声音，检查一下麦克风",
+   "Ничего не слышно, проверьте микрофон"
+  ],
+  [
+   "没听清，再说一次",
+   "Не расслышала, повтори ещё раз"
+  ],
+  [
+   "录音出错：",
+   "Ошибка записи: "
+  ],
+  [
+   "正在打开麦克风…",
+   "Открываю микрофон…"
+  ],
+  [
+   "打不开麦克风：",
+   "Не удалось открыть микрофон: "
+  ],
+  [
+   "录音中 ",
+   "Запись "
+  ],
+  [
+   " · 松开结束",
+   " · отпустите, чтобы закончить"
+  ],
+  [
+   "说点什么…",
+   "Скажите что-нибудь…"
+  ],
+  [
+   "上传图片",
+   "Загрузить картинку"
+  ],
+  [
+   "截取当前屏幕",
+   "Сделать скриншот экрана"
+  ],
+  [
+   "按住说话",
+   "Удерживайте, чтобы говорить"
+  ],
+  [
+   "已选图片",
+   "Выбранная картинка"
+  ],
+  [
+   "移除图片",
+   "Убрать картинку"
+  ],
+  [
+   "只支持 PNG / JPEG / WebP / GIF",
+   "Поддерживаются только PNG / JPEG / WebP / GIF"
+  ],
+  [
+   "读图失败：",
+   "Не удалось прочитать картинку: "
+  ],
+  [
+   "截屏失败：",
+   "Не удалось сделать скриншот: "
+  ],
+  [
+   "当前环境不支持截屏，先用上传试试",
+   "В этой среде скриншот недоступен — попробуйте загрузить картинку"
+  ],
+  [
+   "图片还在处理，稍等一下",
+   "Картинка ещё обрабатывается, подождите немного"
+  ],
+  [
+   "对话失败：",
+   "Ошибка чата: "
+  ],
+  [
+   "对话异常：",
+   "Сбой чата: "
+  ],
+  [
+   "当前环境不支持截屏",
+   "В этой среде скриншот недоступен"
+  ],
+  [
+   "查看余额",
+   "Посмотреть баланс"
+  ],
+  [
+   "查询天气",
+   "Узнать погоду"
+  ],
+  [
+   "对话",
+   "Чат"
+  ],
+  [
+   "回到初始位置",
+   "Вернуть на место"
+  ],
+  [
+   "% -> [档",
+   "% -> [уровень "
+  ],
+  [
+   "->null    播完即停（回待机，收起气泡）",
+   "->null    доиграть и остановиться (вернуться в ожидание, убрать пузырь)"
+  ],
+  [
+   "配置响应不是成品聚合（host 版本不匹配？）",
+   "ответ с конфигом — не готовый агрегат (версия host не совпадает?)"
+  ],
+  [
+   "吃白饭",
+   "Поесть риса"
+  ],
+  [
+   "开饭了——",
+   "Кушать подано…"
+  ],
+  [
+   "白饭时间到！",
+   "Время белого риса!"
+  ],
+  [
+   "饿了饿了饿了",
+   "Голодная-голодная-голодная"
+  ],
+  [
+   "等我下去……",
+   "Сейчас спущусь…"
+  ],
+  [
+   "下面有饭香",
+   "Снизу пахнет едой"
+  ],
+  [
+   "让一让，我下去了",
+   "Посторонитесь, я спускаюсь"
+  ],
+  [
+   "饭呢？饭呢？",
+   "Где еда? Где еда?"
+  ],
+  [
+   "快点快点",
+   "Скорее-скорее"
+  ],
+  [
+   "……还没好吗",
+   "…ещё не готово?"
+  ],
+  [
+   "掉下来了！",
+   "Падает!"
+  ],
+  [
+   "接住！",
+   "Ловлю!"
+  ],
+  [
+   "来了来了",
+   "Бегу-бегу"
+  ],
+  [
+   "碗饭最香",
+   "Из миски вкуснее всего"
+  ],
+  [
+   "这个碗我要了",
+   "Эта миска моя"
+  ],
+  [
+   "再来一碗",
+   "Ещё миску"
+  ],
+  [
+   "饭团饭团",
+   "Онигири, онигири"
+  ],
+  [
+   "一口一个",
+   "Один за другим"
+  ],
+  [
+   "捏得刚好",
+   "Слеплено в самый раз"
+  ],
+  [
+   "嗝——还能吃！",
+   "Ик — ещё могу!"
+  ],
+  [
+   "这点不够塞牙缝",
+   "Этого даже на один зуб не хватит"
+  ],
+  [
+   "再来十份",
+   "Ещё десять порций"
+  ],
+  [
+   "这只宠物没显示在网页里（display=",
+   "Этот питомец не отображается на странице (display="
+  ],
+  [
+   "取锁失败：",
+   "Не удалось взять блокировку: "
+  ],
+  [
+   "上一场还没收干净，等它过期…",
+   "Прошлый прогон ещё не закрыт, ждём, когда истечёт…"
+  ],
+  [
+   "宠物被别人占着，等会儿再试",
+   "Питомца занимает кто-то другой, попробуйте позже"
+  ],
+  [
+   "点播失败：",
+   "Не удалось запустить показ: "
+  ],
+  [
+   "这一页找不到这只宠物",
+   "На этой странице нет такого питомца"
+  ],
+  [
+   "锁丢了，表演结束",
+   "Блокировка потеряна, представление окончено"
+  ],
+  [
+   "用户接管，已收场",
+   "Пользователь взял управление, всё закрыто"
+  ],
+  [
+   "重新开始",
+   "Начать заново"
+  ],
+  [
+   "吃白饭 —— 开饭了",
+   "Ем даром — обед подан"
+  ],
+  [
+   "（齿轮照旧）",
+   "(шестерёнка как раньше)"
+  ],
+  [
+   "sprite 里找不到引用的 <symbol>",
+   "в sprite не найден указанный <symbol>"
+  ],
+  [
+   "图标渲染失败：",
+   "Не удалось отрисовать иконку: "
+  ],
+  [
+   "图标渲成了空 SVG",
+   "Иконка отрисовалась в пустой SVG"
+  ],
+  [
+   "\n.pet-chat {\n  display: flex;\n  flex-direction: column;\n  height: 100%;\n  min-height: 0;\n  gap: ${px(SIZE.gapWide)};\n  padding: ${px(SIZE.pad)} ${px(SIZE.pad)} ${px(SIZE.padBottom)};\n  color: var(--dsw-alias-label-primary);\n  font: var(--dsw-font-s-14);\n}\n\n.pet-chat-tabs {\n  display: flex;\n  flex-wrap: wrap;\n  gap: ${px(SIZE.gapTight)};\n  flex: 0 0 auto;\n}\n\n.pet-chat-tab {\n  border: 1px solid var(--dsw-alias-border-l2);\n  background: transparent;\n  color: var(--dsw-alias-label-secondary);\n  border-radius: var(--dsw-radius-md);\n  padding: ${px(SIZE.tabPadY)} ${px(SIZE.tabPadX)};\n  font: var(--dsw-font-xxs-12);\n  cursor: pointer;\n  transition: background var(--ds-transition-duration-fast) var(--ds-ease-in-out),\n    color var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-tab:hover {\n  background: var(--dsw-alias-interactive-bg-hover);\n}\n\n.pet-chat-tab[aria-pressed=\"true\"] {\n  background: var(--dsw-alias-bg-multi-select);\n  border-color: var(--dsw-alias-border-l3);\n  color: var(--dsw-alias-label-primary);\n  font-weight: 500;\n}\n\n.pet-chat-tools {\n  display: flex;\n  justify-content: flex-end;\n  gap: ${px(SIZE.gapTight)};\n  flex: 0 0 auto;\n}\n\n/* 人设卷帘：展开时把消息列表顶下去，而不是浮在对话上——人设可以很长，浮层会挡住内容。\n   0fr → 1fr 是唯一不用量高度的展开过渡；夹层负责裁剪，正文层才放内边距与边框，\n   否则收起时 padding 与 border 仍在，留下一道缝。 */\n.pet-chat-persona {\n  display: grid;\n  grid-template-rows: 0fr;\n  flex: 0 0 auto;\n  transition: grid-template-rows var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-persona.is-open {\n  grid-template-rows: 1fr;\n}\n\n.pet-chat-persona-clip {\n  min-height: 0;\n  overflow: hidden;\n}\n\n.pet-chat-persona-body {\n  max-height: ${px(SIZE.personaMaxH)};\n  overflow-y: auto;\n  padding: ${px(SIZE.bubblePadY)} ${px(SIZE.bubblePadX)};\n  border: 1px solid var(--dsw-alias-border-l2);\n  border-radius: var(--dsw-radius-md);\n  background: var(--dsw-alias-bg-module-platform);\n  color: var(--dsw-alias-label-primary);\n  font: var(--dsw-font-s-14);\n  line-height: 1.6;\n  /* 人设正文自己带换行与缩进：保留排版，长单词与 URL 也要能断开 */\n  white-space: pre-wrap;\n  word-break: break-word;\n}\n\n.pet-chat-orphans {\n  display: flex;\n  align-items: center;\n  gap: ${px(SIZE.gap)};\n  flex: 0 0 auto;\n  padding: ${px(SIZE.gapTight)} ${px(SIZE.tabPadX)};\n  border-radius: var(--dsw-radius-md);\n  background: var(--dsw-alias-bg-multi-select);\n  color: var(--dsw-alias-label-secondary);\n  font: var(--dsw-font-xxs-12);\n}\n\n.pet-chat-confirm {\n  display: flex;\n  align-items: center;\n  gap: ${px(SIZE.gap)};\n  flex: 0 0 auto;\n  padding: ${px(SIZE.gapTight)} ${px(SIZE.tabPadX)};\n  border-radius: var(--dsw-radius-md);\n  background: var(--dsw-alias-interactive-bg-hover-danger);\n  color: var(--dsw-alias-label-primary);\n  font: var(--dsw-font-xxs-12);\n}\n\n.pet-chat-danger {\n  flex: 0 0 auto;\n  border: none;\n  border-radius: var(--dsw-radius-sm);\n  background: var(--dsw-alias-state-error-primary);\n  color: var(--dsw-alias-label-primary-foreground);\n  padding: ${px(SIZE.toolPadY)} ${px(SIZE.tabPadX)};\n  font: var(--dsw-font-xxs-12);\n  cursor: pointer;\n  transition: background var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-danger:hover {\n  background: var(--dsw-alias-state-error-secondary);\n}\n\n.pet-chat-confirm-actions {\n  display: flex;\n  justify-content: flex-end;\n  gap: ${px(SIZE.gap)};\n}\n\n/* 指南页卡片图标：框架给的槽位只按图标尺寸排版，所以让 logo 铺满它 */\n.pet-chat-guide-icon {\n  width: 100%;\n  height: 100%;\n  object-fit: contain;\n  border-radius: var(--dsw-radius-xs);\n  display: block;\n}\n\n.pet-chat-tool {\n  border: 1px solid var(--dsw-alias-border-l2);\n  background: transparent;\n  color: var(--dsw-alias-label-secondary);\n  border-radius: var(--dsw-radius-sm);\n  padding: ${px(SIZE.toolPadY)} ${px(SIZE.toolPadX)};\n  font: var(--dsw-font-xxs-12);\n  cursor: pointer;\n}\n\n.pet-chat-tool:hover:not(:disabled) {\n  background: var(--dsw-alias-interactive-bg-hover);\n}\n\n.pet-chat-tool[aria-pressed=\"true\"] {\n  background: var(--dsw-alias-bg-multi-select);\n  border-color: var(--dsw-alias-border-l3);\n  color: var(--dsw-alias-label-primary);\n}\n\n.pet-chat-tool:disabled {\n  opacity: 0.5;\n  cursor: default;\n}\n\n.pet-chat-list {\n  flex: 1 1 auto;\n  min-height: 0;\n  overflow-y: auto;\n  display: flex;\n  flex-direction: column;\n  gap: ${px(SIZE.listGap)};\n  padding-right: ${px(SIZE.hairline)};\n}\n\n.pet-chat-older {\n  display: flex;\n  justify-content: center;\n  flex: 0 0 auto;\n}\n\n.pet-chat-older-btn {\n  border: none;\n  border-radius: ${px(SIZE.pill)};\n  background: var(--dsw-alias-interactive-bg-hover);\n  color: var(--dsw-alias-label-secondary);\n  padding: ${px(SIZE.pillPadY)} ${px(SIZE.tabPadX)};\n  font: var(--dsw-font-xxs-12);\n  cursor: pointer;\n  transition: background var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-older-btn:hover {\n  background: var(--dsw-alias-interactive-bg-active);\n}\n\n.pet-chat-older-note {\n  color: var(--dsw-alias-label-tertiary);\n  font: var(--dsw-font-xxs-12);\n  padding: ${px(SIZE.pillPadY)} 0;\n}\n\n.pet-chat-memory {\n  display: flex;\n  align-items: center;\n  gap: ${px(SIZE.gap)};\n  flex: 0 0 auto;\n  color: var(--dsw-alias-label-caption);\n  font: var(--dsw-font-xxxs-11);\n}\n\n/* 线本身用伪元素画，文字居中：视觉上是「一条带说明的分隔线」 */\n.pet-chat-memory::before,\n.pet-chat-memory::after {\n  content: '';\n  flex: 1 1 auto;\n  border-top: 1px dashed var(--dsw-alias-border-l3);\n}\n\n.pet-chat-memory-note {\n  flex: 0 0 auto;\n}\n\n.pet-chat-round {\n  display: flex;\n  align-items: flex-start;\n  gap: ${px(SIZE.gap)};\n}\n\n/* 多选模式：整轮是一张可点卡片；选中给浅底，未选中透明（与豆包的选中样式一致） */\n.pet-chat-round.is-selecting {\n  padding: ${px(SIZE.gapTight)} ${px(SIZE.gapWide)};\n  border-radius: var(--dsw-radius-md);\n  cursor: pointer;\n  transition: background var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-round.is-selecting:hover {\n  background: var(--dsw-alias-interactive-bg-hover);\n}\n\n.pet-chat-round.is-selected {\n  background: var(--dsw-alias-bg-multi-select);\n}\n\n.pet-chat-pick {\n  flex: 0 0 auto;\n  padding-top: ${px(SIZE.gapTight)};\n  opacity: 0.55;\n  cursor: pointer;\n}\n\n.pet-chat-pick:hover {\n  opacity: 1;\n}\n\n.pet-chat-round-body {\n  flex: 1 1 auto;\n  min-width: 0;\n  display: flex;\n  flex-direction: column;\n  gap: ${px(SIZE.gap)};\n}\n\n.pet-chat-msg {\n  display: flex;\n  flex-direction: row;\n  align-items: flex-start;\n  gap: ${px(SIZE.gap)};\n  max-width: 92%;\n}\n\n.pet-chat-msg.is-me {\n  align-self: flex-end;\n  flex-direction: row-reverse;\n}\n\n.pet-chat-msg.is-pet {\n  align-self: flex-start;\n}\n\n.pet-chat-avatar {\n  flex: 0 0 auto;\n  width: ${px(SIZE.avatar)};\n  height: ${px(SIZE.avatar)};\n  border-radius: 50%;\n  object-fit: cover;\n}\n\n.pet-chat-msg.is-pet .pet-chat-avatar {\n  border: 1px solid var(--dsw-alias-border-l2);\n}\n\n.pet-chat-bubble {\n  padding: ${px(SIZE.bubblePadY)} ${px(SIZE.bubblePadX)};\n  border-radius: var(--dsw-radius-md);\n  word-break: break-word;\n  line-height: 1.6;\n}\n\n.pet-chat-text {\n  white-space: pre-wrap;\n}\n\n.pet-chat-msg.is-me .pet-chat-bubble {\n  background: var(--dsw-specific-bubble);\n  color: var(--dsw-alias-label-primary);\n}\n\n.pet-chat-msg.is-pet .pet-chat-bubble {\n  background: var(--dsw-alias-bg-module-platform);\n  color: var(--dsw-alias-label-primary);\n}\n\n.pet-chat-img-btn {\n  display: block;\n  margin-top: ${px(SIZE.gapTight)};\n  padding: 0;\n  border: none;\n  background: none;\n  cursor: zoom-in;\n}\n\n.pet-chat-img {\n  display: block;\n  max-width: ${px(SIZE.imgMaxW)};\n  max-height: ${px(SIZE.imgMaxH)};\n  border-radius: var(--dsw-radius-sm);\n  object-fit: contain;\n}\n\n.pet-chat-time {\n  display: inline-flex;\n  align-items: center;\n  gap: ${px(SIZE.gap)};\n  margin-top: ${px(SIZE.hairline)};\n  font: var(--dsw-font-xxxs-11);\n  color: var(--dsw-alias-label-caption);\n}\n\n/* 时间右边的播报 / 动作按钮：与时间同字号，靠透明度与颜色表意，不占额外行高 */\n.pet-chat-speak,\n.pet-chat-action {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  width: ${px(SIZE.hairline * 12)};\n  height: ${px(SIZE.hairline * 12)};\n  border: 0;\n  padding: 0;\n  background: transparent;\n  font: inherit;\n  line-height: 1;\n  color: inherit;\n  cursor: pointer;\n  opacity: 0.55;\n  transition:\n    opacity 0.15s,\n    color 0.15s;\n}\n\n.pet-chat-speak:hover,\n.pet-chat-action:hover {\n  opacity: 1;\n}\n\n/* 动作键图标：内联 SVG 单色三角，颜色跟行内文字走。\n   换成 emoji（▶️）会渲染成一块彩色方块，和喇叭放在一起就是两种风格。 */\n.pet-chat-action-icon {\n  display: block;\n  width: ${px(SIZE.hairline * 5)};\n  height: ${px(SIZE.hairline * 5)};\n}\n\n/* 生成中：只有上半圈带色的细环，靠旋转表达「在生成」。\n   尺寸与时间文字同高；border-box + flex:none 是必须的：默认 content-box 会把描边算在尺寸外，\n   而在 flex 行里被压缩时环会变成椭圆，看着就是个「奇怪的圆角方块」。 */\n.pet-chat-speak.is-loading {\n  opacity: 0.9;\n  cursor: default;\n}\n\n.pet-chat-speak.is-loading::before {\n  content: '';\n  box-sizing: border-box;\n  flex: none;\n  width: ${px(SIZE.spinner)};\n  height: ${px(SIZE.spinner)};\n  border: 1.5px solid var(--dsw-alias-border-l2);\n  border-top-color: var(--dsw-alias-label-secondary);\n  border-radius: 50%;\n  animation: pet-chat-spin 0.8s linear infinite;\n}\n\n/* 播放中：主色 + 满不透明，和「可播放」明显区分 */\n.pet-chat-speak.is-playing {\n  opacity: 1;\n  color: var(--dsw-alias-state-business-primary);\n  cursor: default;\n}\n\n/* 失败：压暗表示没成，但仍可点（重试），所以指针保持手型 */\n.pet-chat-speak.is-failed {\n  opacity: 0.5;\n}\n\n@keyframes pet-chat-spin {\n  to {\n    transform: rotate(360deg);\n  }\n}\n\n.pet-chat-time.is-pet {\n  align-self: flex-start;\n  /* 与宠物气泡左沿对齐：让时间明显属于这一轮的回答，而不是下一轮提问的开头 */\n  margin-left: ${px(SIZE.avatar + SIZE.gap)};\n}\n\n.pet-chat-time.is-me {\n  align-self: flex-end;\n}\n\n.pet-chat-hint {\n  color: var(--dsw-alias-label-tertiary);\n  font: var(--dsw-font-xxs-12);\n}\n\n.pet-chat-error {\n  color: var(--dsw-alias-state-error-primary);\n  font: var(--dsw-font-xxs-12);\n}\n\n.pet-chat-composer {\n  flex: 0 0 auto;\n  display: flex;\n  flex-direction: column;\n  gap: ${px(SIZE.gapTight)};\n  padding: ${px(SIZE.composerPad)} ${px(SIZE.pad)} ${px(SIZE.composerPadBottom)};\n  border: 1px solid var(--dsw-alias-border-l2);\n  border-radius: var(--dsw-radius-xl);\n  background: var(--dsw-specific-input-major);\n  transition: border-color var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-composer:focus-within {\n  border-color: var(--dsw-alias-state-business-primary);\n}\n\n.pet-chat-composer.is-drop-target {\n  border-color: var(--dsw-alias-state-business-primary);\n}\n\n.pet-chat-preview {\n  display: flex;\n  align-items: center;\n  gap: ${px(SIZE.gap)};\n}\n\n.pet-chat-preview-img {\n  width: ${px(SIZE.preview)};\n  height: ${px(SIZE.preview)};\n  object-fit: cover;\n  border-radius: var(--dsw-radius-sm);\n  border: 1px solid var(--dsw-alias-border-l2);\n}\n\n.pet-chat-preview-meta {\n  font: var(--dsw-font-xxxs-11);\n  color: var(--dsw-alias-label-tertiary);\n}\n\n.pet-chat-input {\n  width: 100%;\n  resize: none;\n  border: none;\n  background: transparent;\n  color: var(--dsw-alias-label-primary);\n  padding: 0;\n  min-height: ${px(SIZE.inputMinH)};\n  max-height: ${px(SIZE.inputMaxH)};\n  overflow-y: auto;\n  font: var(--dsw-font-s-14);\n  outline: none;\n}\n\n.pet-chat-input::placeholder {\n  color: var(--dsw-alias-label-tertiary);\n}\n\n.pet-chat-composer-bar {\n  display: flex;\n  align-items: center;\n  gap: ${px(SIZE.gap)};\n}\n\n.pet-chat-attach {\n  display: inline-flex;\n  align-items: center;\n  gap: ${px(SIZE.hairline)};\n  border: 1px solid var(--dsw-alias-border-l2);\n  border-radius: ${px(SIZE.pill)};\n  padding: ${px(SIZE.pillPadY)} ${px(SIZE.tabPadX)};\n  font: var(--dsw-font-xxs-12);\n  color: var(--dsw-alias-label-secondary);\n  cursor: pointer;\n  user-select: none;\n  transition: background var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-attach:hover {\n  background: var(--dsw-alias-interactive-bg-hover);\n}\n\n.pet-chat-file {\n  display: none;\n}\n\n.pet-chat-composer-spacer {\n  flex: 1 1 auto;\n}\n\n.pet-chat-send {\n  flex: 0 0 auto;\n  width: ${px(SIZE.send)};\n  height: ${px(SIZE.send)};\n  display: grid;\n  place-items: center;\n  border: none;\n  border-radius: 50%;\n  background: var(--dsw-alias-button-info-fill);\n  color: var(--dsw-alias-label-primary-foreground);\n  cursor: pointer;\n  transition: background var(--ds-transition-duration-fast) var(--ds-ease-in-out),\n    opacity var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-send:hover:not(:disabled) {\n  background: var(--dsw-alias-button-info-hover);\n}\n\n.pet-chat-send:disabled {\n  opacity: 0.45;\n  cursor: default;\n}\n\n/* 生成中：输入的文字压成三级色，与转圈一起说明「这句已经发出去了，在等回复」。\n   输入框本身仍可编辑（可以先把下一句打好），所以只改颜色、不 pointer-events: none。 */\n.pet-chat-composer.is-busy .pet-chat-input {\n  color: var(--dsw-alias-label-tertiary);\n}\n\n/* 发送键里的转圈：与播报按钮共用 pet-chat-spin，只画半圈弧。\n   box-sizing 必须 border-box，否则 1.5px 描边会把 12px 撑大，在 34px 的圆钮里显得偏大。 */\n.pet-chat-send-spinner {\n  box-sizing: border-box;\n  width: ${px(SIZE.spinner)};\n  height: ${px(SIZE.spinner)};\n  border: 1.5px solid transparent;\n  border-top-color: currentColor;\n  border-right-color: currentColor;\n  border-radius: 50%;\n  animation: pet-chat-spin 0.8s linear infinite;\n}\n\n/* 悬浮提示气泡：挂在 body 上按光标定位（见 ./tooltip），不在 .pet-chat 里，\n   所以字体与颜色全部自带——气泡是深色底，两种主题下都靠白字与背景的对比度读。 */\n.pet-chat-tip {\n  position: fixed;\n  z-index: 2147483000;\n  max-width: ${px(SIZE.tipMaxW)};\n  padding: ${px(SIZE.tipPadY)} ${px(SIZE.tipPadX)};\n  border-radius: var(--dsw-radius-sm);\n  background: var(--dsw-alias-tooltip-bg);\n  color: var(--dsw-static-neutral-00);\n  font: var(--dsw-font-xxs-12);\n  white-space: nowrap;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  pointer-events: none;\n  opacity: 0;\n  transition: opacity var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-tip.is-on {\n  opacity: 1;\n}\n",
+   "\n.pet-chat {\n  display: flex;\n  flex-direction: column;\n  height: 100%;\n  min-height: 0;\n  gap: ${px(SIZE.gapWide)};\n  padding: ${px(SIZE.pad)} ${px(SIZE.pad)} ${px(SIZE.padBottom)};\n  color: var(--dsw-alias-label-primary);\n  font: var(--dsw-font-s-14);\n}\n\n.pet-chat-tabs {\n  display: flex;\n  flex-wrap: wrap;\n  gap: ${px(SIZE.gapTight)};\n  flex: 0 0 auto;\n}\n\n.pet-chat-tab {\n  border: 1px solid var(--dsw-alias-border-l2);\n  background: transparent;\n  color: var(--dsw-alias-label-secondary);\n  border-radius: var(--dsw-radius-md);\n  padding: ${px(SIZE.tabPadY)} ${px(SIZE.tabPadX)};\n  font: var(--dsw-font-xxs-12);\n  cursor: pointer;\n  transition: background var(--ds-transition-duration-fast) var(--ds-ease-in-out),\n    color var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-tab:hover {\n  background: var(--dsw-alias-interactive-bg-hover);\n}\n\n.pet-chat-tab[aria-pressed=\"true\"] {\n  background: var(--dsw-alias-bg-multi-select);\n  border-color: var(--dsw-alias-border-l3);\n  color: var(--dsw-alias-label-primary);\n  font-weight: 500;\n}\n\n.pet-chat-tools {\n  display: flex;\n  justify-content: flex-end;\n  gap: ${px(SIZE.gapTight)};\n  flex: 0 0 auto;\n}\n\n/* Персонаж-шторка: при раскрытии сдвигает список сообщений вниз, а не нависает над чатом — персонаж бывает длинным, всплывающий слой перекрыл бы содержимое.\n   Переход 0fr → 1fr — единственный способ раскрыть без измерения высоты; обрезкой занимается промежуточный слой, а внутренние отступы и рамку несёт основной,\n   иначе в свёрнутом виде padding и border остаются и оставляют щель. */\n.pet-chat-persona {\n  display: grid;\n  grid-template-rows: 0fr;\n  flex: 0 0 auto;\n  transition: grid-template-rows var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-persona.is-open {\n  grid-template-rows: 1fr;\n}\n\n.pet-chat-persona-clip {\n  min-height: 0;\n  overflow: hidden;\n}\n\n.pet-chat-persona-body {\n  max-height: ${px(SIZE.personaMaxH)};\n  overflow-y: auto;\n  padding: ${px(SIZE.bubblePadY)} ${px(SIZE.bubblePadX)};\n  border: 1px solid var(--dsw-alias-border-l2);\n  border-radius: var(--dsw-radius-md);\n  background: var(--dsw-alias-bg-module-platform);\n  color: var(--dsw-alias-label-primary);\n  font: var(--dsw-font-s-14);\n  line-height: 1.6;\n  /* Текст персонажа несёт свои переводы строк и отступы: вёрстку сохраняем, длинные слова и URL тоже должны переноситься */\n  white-space: pre-wrap;\n  word-break: break-word;\n}\n\n.pet-chat-orphans {\n  display: flex;\n  align-items: center;\n  gap: ${px(SIZE.gap)};\n  flex: 0 0 auto;\n  padding: ${px(SIZE.gapTight)} ${px(SIZE.tabPadX)};\n  border-radius: var(--dsw-radius-md);\n  background: var(--dsw-alias-bg-multi-select);\n  color: var(--dsw-alias-label-secondary);\n  font: var(--dsw-font-xxs-12);\n}\n\n.pet-chat-confirm {\n  display: flex;\n  align-items: center;\n  gap: ${px(SIZE.gap)};\n  flex: 0 0 auto;\n  padding: ${px(SIZE.gapTight)} ${px(SIZE.tabPadX)};\n  border-radius: var(--dsw-radius-md);\n  background: var(--dsw-alias-interactive-bg-hover-danger);\n  color: var(--dsw-alias-label-primary);\n  font: var(--dsw-font-xxs-12);\n}\n\n.pet-chat-danger {\n  flex: 0 0 auto;\n  border: none;\n  border-radius: var(--dsw-radius-sm);\n  background: var(--dsw-alias-state-error-primary);\n  color: var(--dsw-alias-label-primary-foreground);\n  padding: ${px(SIZE.toolPadY)} ${px(SIZE.tabPadX)};\n  font: var(--dsw-font-xxs-12);\n  cursor: pointer;\n  transition: background var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-danger:hover {\n  background: var(--dsw-alias-state-error-secondary);\n}\n\n.pet-chat-confirm-actions {\n  display: flex;\n  justify-content: flex-end;\n  gap: ${px(SIZE.gap)};\n}\n\n/* Иконка карточки на странице руководства: слот от фреймворка рассчитан только на размер иконки, поэтому растягиваем logo на весь слот */\n.pet-chat-guide-icon {\n  width: 100%;\n  height: 100%;\n  object-fit: contain;\n  border-radius: var(--dsw-radius-xs);\n  display: block;\n}\n\n.pet-chat-tool {\n  border: 1px solid var(--dsw-alias-border-l2);\n  background: transparent;\n  color: var(--dsw-alias-label-secondary);\n  border-radius: var(--dsw-radius-sm);\n  padding: ${px(SIZE.toolPadY)} ${px(SIZE.toolPadX)};\n  font: var(--dsw-font-xxs-12);\n  cursor: pointer;\n}\n\n.pet-chat-tool:hover:not(:disabled) {\n  background: var(--dsw-alias-interactive-bg-hover);\n}\n\n.pet-chat-tool[aria-pressed=\"true\"] {\n  background: var(--dsw-alias-bg-multi-select);\n  border-color: var(--dsw-alias-border-l3);\n  color: var(--dsw-alias-label-primary);\n}\n\n.pet-chat-tool:disabled {\n  opacity: 0.5;\n  cursor: default;\n}\n\n.pet-chat-list {\n  flex: 1 1 auto;\n  min-height: 0;\n  overflow-y: auto;\n  display: flex;\n  flex-direction: column;\n  gap: ${px(SIZE.listGap)};\n  padding-right: ${px(SIZE.hairline)};\n}\n\n.pet-chat-older {\n  display: flex;\n  justify-content: center;\n  flex: 0 0 auto;\n}\n\n.pet-chat-older-btn {\n  border: none;\n  border-radius: ${px(SIZE.pill)};\n  background: var(--dsw-alias-interactive-bg-hover);\n  color: var(--dsw-alias-label-secondary);\n  padding: ${px(SIZE.pillPadY)} ${px(SIZE.tabPadX)};\n  font: var(--dsw-font-xxs-12);\n  cursor: pointer;\n  transition: background var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-older-btn:hover {\n  background: var(--dsw-alias-interactive-bg-active);\n}\n\n.pet-chat-older-note {\n  color: var(--dsw-alias-label-tertiary);\n  font: var(--dsw-font-xxs-12);\n  padding: ${px(SIZE.pillPadY)} 0;\n}\n\n.pet-chat-memory {\n  display: flex;\n  align-items: center;\n  gap: ${px(SIZE.gap)};\n  flex: 0 0 auto;\n  color: var(--dsw-alias-label-caption);\n  font: var(--dsw-font-xxxs-11);\n}\n\n/* Саму линию рисуем псевдоэлементом, текст по центру: визуально это «разделитель с подписью» */\n.pet-chat-memory::before,\n.pet-chat-memory::after {\n  content: '';\n  flex: 1 1 auto;\n  border-top: 1px dashed var(--dsw-alias-border-l3);\n}\n\n.pet-chat-memory-note {\n  flex: 0 0 auto;\n}\n\n.pet-chat-round {\n  display: flex;\n  align-items: flex-start;\n  gap: ${px(SIZE.gap)};\n}\n\n/* Режим множественного выбора: весь ход — одна кликабельная карточка; у выбранной светлый фон, у невыбранной прозрачный (как в стиле выбора у Doubao) */\n.pet-chat-round.is-selecting {\n  padding: ${px(SIZE.gapTight)} ${px(SIZE.gapWide)};\n  border-radius: var(--dsw-radius-md);\n  cursor: pointer;\n  transition: background var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-round.is-selecting:hover {\n  background: var(--dsw-alias-interactive-bg-hover);\n}\n\n.pet-chat-round.is-selected {\n  background: var(--dsw-alias-bg-multi-select);\n}\n\n.pet-chat-pick {\n  flex: 0 0 auto;\n  padding-top: ${px(SIZE.gapTight)};\n  opacity: 0.55;\n  cursor: pointer;\n}\n\n.pet-chat-pick:hover {\n  opacity: 1;\n}\n\n.pet-chat-round-body {\n  flex: 1 1 auto;\n  min-width: 0;\n  display: flex;\n  flex-direction: column;\n  gap: ${px(SIZE.gap)};\n}\n\n.pet-chat-msg {\n  display: flex;\n  flex-direction: row;\n  align-items: flex-start;\n  gap: ${px(SIZE.gap)};\n  max-width: 92%;\n}\n\n.pet-chat-msg.is-me {\n  align-self: flex-end;\n  flex-direction: row-reverse;\n}\n\n.pet-chat-msg.is-pet {\n  align-self: flex-start;\n}\n\n.pet-chat-avatar {\n  flex: 0 0 auto;\n  width: ${px(SIZE.avatar)};\n  height: ${px(SIZE.avatar)};\n  border-radius: 50%;\n  object-fit: cover;\n}\n\n.pet-chat-msg.is-pet .pet-chat-avatar {\n  border: 1px solid var(--dsw-alias-border-l2);\n}\n\n.pet-chat-bubble {\n  padding: ${px(SIZE.bubblePadY)} ${px(SIZE.bubblePadX)};\n  border-radius: var(--dsw-radius-md);\n  word-break: break-word;\n  line-height: 1.6;\n}\n\n.pet-chat-text {\n  white-space: pre-wrap;\n}\n\n.pet-chat-msg.is-me .pet-chat-bubble {\n  background: var(--dsw-specific-bubble);\n  color: var(--dsw-alias-label-primary);\n}\n\n.pet-chat-msg.is-pet .pet-chat-bubble {\n  background: var(--dsw-alias-bg-module-platform);\n  color: var(--dsw-alias-label-primary);\n}\n\n.pet-chat-img-btn {\n  display: block;\n  margin-top: ${px(SIZE.gapTight)};\n  padding: 0;\n  border: none;\n  background: none;\n  cursor: zoom-in;\n}\n\n.pet-chat-img {\n  display: block;\n  max-width: ${px(SIZE.imgMaxW)};\n  max-height: ${px(SIZE.imgMaxH)};\n  border-radius: var(--dsw-radius-sm);\n  object-fit: contain;\n}\n\n.pet-chat-time {\n  display: inline-flex;\n  align-items: center;\n  gap: ${px(SIZE.gap)};\n  margin-top: ${px(SIZE.hairline)};\n  font: var(--dsw-font-xxxs-11);\n  color: var(--dsw-alias-label-caption);\n}\n\n/* Кнопки озвучки / действий справа от времени: тот же размер шрифта, что у времени, смысл передают прозрачностью и цветом, лишней высоты строки не занимают */\n.pet-chat-speak,\n.pet-chat-action {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  width: ${px(SIZE.hairline * 12)};\n  height: ${px(SIZE.hairline * 12)};\n  border: 0;\n  padding: 0;\n  background: transparent;\n  font: inherit;\n  line-height: 1;\n  color: inherit;\n  cursor: pointer;\n  opacity: 0.55;\n  transition:\n    opacity 0.15s,\n    color 0.15s;\n}\n\n.pet-chat-speak:hover,\n.pet-chat-action:hover {\n  opacity: 1;\n}\n\n/* Иконка кнопки действия: инлайн-SVG, однотонный треугольник, цвет наследуется от текста строки.\n   emoji (▶️) отрисовался бы цветным квадратом и рядом с динамиком выглядел бы как другой стиль. */\n.pet-chat-action-icon {\n  display: block;\n  width: ${px(SIZE.hairline * 5)};\n  height: ${px(SIZE.hairline * 5)};\n}\n\n/* Генерация: тонкое кольцо, окрашена только верхняя половина, вращение передаёт «идёт генерация».\n   Размер в высоту текста времени; border-box + flex:none обязательны: по умолчанию content-box выносит обводку за размер,\n   а при сжатии во flex-строке кольцо становится овалом и выглядит как «странный скруглённый квадрат». */\n.pet-chat-speak.is-loading {\n  opacity: 0.9;\n  cursor: default;\n}\n\n.pet-chat-speak.is-loading::before {\n  content: '';\n  box-sizing: border-box;\n  flex: none;\n  width: ${px(SIZE.spinner)};\n  height: ${px(SIZE.spinner)};\n  border: 1.5px solid var(--dsw-alias-border-l2);\n  border-top-color: var(--dsw-alias-label-secondary);\n  border-radius: 50%;\n  animation: pet-chat-spin 0.8s linear infinite;\n}\n\n/* Играет: основной цвет + полная непрозрачность, явно отличается от «можно включить» */\n.pet-chat-speak.is-playing {\n  opacity: 1;\n  color: var(--dsw-alias-state-business-primary);\n  cursor: default;\n}\n\n/* Ошибка: затемнено — не получилось, но клик доступен (повтор), поэтому курсор остаётся «рукой» */\n.pet-chat-speak.is-failed {\n  opacity: 0.5;\n}\n\n@keyframes pet-chat-spin {\n  to {\n    transform: rotate(360deg);\n  }\n}\n\n.pet-chat-time.is-pet {\n  align-self: flex-start;\n  /* Выровнено по левому краю пузыря питомца: время явно относится к ответу этого хода, а не к началу следующего вопроса */\n  margin-left: ${px(SIZE.avatar + SIZE.gap)};\n}\n\n.pet-chat-time.is-me {\n  align-self: flex-end;\n}\n\n.pet-chat-hint {\n  color: var(--dsw-alias-label-tertiary);\n  font: var(--dsw-font-xxs-12);\n}\n\n.pet-chat-error {\n  color: var(--dsw-alias-state-error-primary);\n  font: var(--dsw-font-xxs-12);\n}\n\n.pet-chat-composer {\n  flex: 0 0 auto;\n  display: flex;\n  flex-direction: column;\n  gap: ${px(SIZE.gapTight)};\n  padding: ${px(SIZE.composerPad)} ${px(SIZE.pad)} ${px(SIZE.composerPadBottom)};\n  border: 1px solid var(--dsw-alias-border-l2);\n  border-radius: var(--dsw-radius-xl);\n  background: var(--dsw-specific-input-major);\n  transition: border-color var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-composer:focus-within {\n  border-color: var(--dsw-alias-state-business-primary);\n}\n\n.pet-chat-composer.is-drop-target {\n  border-color: var(--dsw-alias-state-business-primary);\n}\n\n.pet-chat-preview {\n  display: flex;\n  align-items: center;\n  gap: ${px(SIZE.gap)};\n}\n\n.pet-chat-preview-img {\n  width: ${px(SIZE.preview)};\n  height: ${px(SIZE.preview)};\n  object-fit: cover;\n  border-radius: var(--dsw-radius-sm);\n  border: 1px solid var(--dsw-alias-border-l2);\n}\n\n.pet-chat-preview-meta {\n  font: var(--dsw-font-xxxs-11);\n  color: var(--dsw-alias-label-tertiary);\n}\n\n.pet-chat-input {\n  width: 100%;\n  resize: none;\n  border: none;\n  background: transparent;\n  color: var(--dsw-alias-label-primary);\n  padding: 0;\n  min-height: ${px(SIZE.inputMinH)};\n  max-height: ${px(SIZE.inputMaxH)};\n  overflow-y: auto;\n  font: var(--dsw-font-s-14);\n  outline: none;\n}\n\n.pet-chat-input::placeholder {\n  color: var(--dsw-alias-label-tertiary);\n}\n\n.pet-chat-composer-bar {\n  display: flex;\n  align-items: center;\n  gap: ${px(SIZE.gap)};\n}\n\n.pet-chat-attach {\n  display: inline-flex;\n  align-items: center;\n  gap: ${px(SIZE.hairline)};\n  border: 1px solid var(--dsw-alias-border-l2);\n  border-radius: ${px(SIZE.pill)};\n  padding: ${px(SIZE.pillPadY)} ${px(SIZE.tabPadX)};\n  font: var(--dsw-font-xxs-12);\n  color: var(--dsw-alias-label-secondary);\n  cursor: pointer;\n  user-select: none;\n  transition: background var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-attach:hover {\n  background: var(--dsw-alias-interactive-bg-hover);\n}\n\n.pet-chat-file {\n  display: none;\n}\n\n.pet-chat-composer-spacer {\n  flex: 1 1 auto;\n}\n\n.pet-chat-send {\n  flex: 0 0 auto;\n  width: ${px(SIZE.send)};\n  height: ${px(SIZE.send)};\n  display: grid;\n  place-items: center;\n  border: none;\n  border-radius: 50%;\n  background: var(--dsw-alias-button-info-fill);\n  color: var(--dsw-alias-label-primary-foreground);\n  cursor: pointer;\n  transition: background var(--ds-transition-duration-fast) var(--ds-ease-in-out),\n    opacity var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-send:hover:not(:disabled) {\n  background: var(--dsw-alias-button-info-hover);\n}\n\n.pet-chat-send:disabled {\n  opacity: 0.45;\n  cursor: default;\n}\n\n/* Генерация: введённый текст приглушён до третичного цвета и вместе со спиннером говорит «это уже отправлено, ждём ответ».\n   Само поле ввода остаётся редактируемым (можно набрать следующую фразу), поэтому меняем только цвет и не ставим pointer-events: none. */\n.pet-chat-composer.is-busy .pet-chat-input {\n  color: var(--dsw-alias-label-tertiary);\n}\n\n/* Спиннер в кнопке отправки: общий с кнопкой озвучки pet-chat-spin, рисует только полудугу.\n   box-sizing обязательно border-box, иначе обводка 1.5px увеличит 12px и в круглой кнопке 34px будет выглядеть крупнее. */\n.pet-chat-send-spinner {\n  box-sizing: border-box;\n  width: ${px(SIZE.spinner)};\n  height: ${px(SIZE.spinner)};\n  border: 1.5px solid transparent;\n  border-top-color: currentColor;\n  border-right-color: currentColor;\n  border-radius: 50%;\n  animation: pet-chat-spin 0.8s linear infinite;\n}\n\n/* Всплывающая подсказка: висит на body и позиционируется по курсору (см. ./tooltip), не внутри .pet-chat,\n   поэтому шрифт и цвета задаёт сама — подсказка на тёмном фоне, в обеих темах читается за счёт контраста белого текста с фоном. */\n.pet-chat-tip {\n  position: fixed;\n  z-index: 2147483000;\n  max-width: ${px(SIZE.tipMaxW)};\n  padding: ${px(SIZE.tipPadY)} ${px(SIZE.tipPadX)};\n  border-radius: var(--dsw-radius-sm);\n  background: var(--dsw-alias-tooltip-bg);\n  color: var(--dsw-static-neutral-00);\n  font: var(--dsw-font-xxs-12);\n  white-space: nowrap;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  pointer-events: none;\n  opacity: 0;\n  transition: opacity var(--ds-transition-duration-fast) var(--ds-ease-in-out);\n}\n\n.pet-chat-tip.is-on {\n  opacity: 1;\n}\n"
+  ],
+  [
+   "dsh-pet: 余额数据非法字段 ",
+   "dsh-pet: недопустимое поле данных баланса "
+  ],
+  [
+   "dsh-pet: 账号余额金额非法 ",
+   "dsh-pet: недопустимая сумма баланса аккаунта "
+  ],
+  [
+   "dsh-pet: commandcode 响应缺少 credits",
+   "dsh-pet: в ответе commandcode нет credits"
+  ],
+  [
+   "dsh-pet: commandcode credits 响应缺少额度字段",
+   "dsh-pet: в ответе commandcode credits нет поля лимита"
+  ],
+  [
+   "dsh-pet: commandcode usage 响应缺少 totalCost",
+   "dsh-pet: в ответе commandcode usage нет totalCost"
+  ],
+  [
+   "dsh-pet: 账号未登录（deepseek-account）",
+   "dsh-pet: аккаунт не авторизован (deepseek-account)"
+  ],
+  [
+   "dsh-pet: 账号余额查询失败",
+   "dsh-pet: не удалось получить баланс аккаунта"
+  ],
+  [
+   "dsh-pet: 账号没有充值钱包余额",
+   "dsh-pet: у аккаунта нет баланса пополняемого кошелька"
+  ],
+  [
+   "dsh-pet: 账号钱包结构非法",
+   "dsh-pet: некорректная структура кошелька аккаунта"
+  ],
+  [
+   "dsh-pet: 缺少账号服务（",
+   "dsh-pet: нет сервиса аккаунта ("
+  ],
+  [
+   "dsh-pet: deepseek balance 响应缺少 balance_infos",
+   "dsh-pet: в ответе deepseek balance нет balance_infos"
+  ],
+  [
+   "dsh-pet: opencode usage 响应缺少 usage",
+   "dsh-pet: в ответе opencode usage нет usage"
+  ],
+  [
+   "dsh-pet: opencode usage 响应缺少窗口",
+   "dsh-pet: в ответе opencode usage нет окон"
+  ],
+  [
+   "provider 定义必须是对象",
+   "определение provider должно быть объектом"
+  ],
+  [
+   "id 必须是非空字符串",
+   "id должен быть непустой строкой"
+  ],
+  [
+   "fetch 必须是函数",
+   "fetch должен быть функцией"
+  ],
+  [
+   "不能覆盖内置服务商: ",
+   "нельзя переопределить встроенного провайдера: "
+  ],
+  [
+   "该服务商 id 已被注册: ",
+   "этот id провайдера уже зарегистрирован: "
+  ],
+  [
+   "余额查询超时（20 秒），请稍后重试",
+   "Превышено время запроса баланса (20 с), повторите позже"
+  ],
+  [
+   "缺少凭证 ",
+   "нет учётных данных "
+  ],
+  [
+   "缺少账号服务（",
+   "нет сервиса аккаунта ("
+  ],
+  [
+   "语音 provider 定义必须是对象",
+   "определение голосового provider должно быть объектом"
+  ],
+  [
+   "provider id 必须是小写 kebab-case，收到 ${JSON.stringify(provider.id)}",
+   "provider id должен быть в нижнем kebab-case, получено ${JSON.stringify(provider.id)}"
+  ],
+  [
+   "provider ${provider.id} 的 name 必须是非空字符串",
+   "provider ${provider.id}: name должен быть непустой строкой"
+  ],
+  [
+   "provider ${provider.id} 的 synthesize 必须是函数",
+   "provider ${provider.id}: synthesize должен быть функцией"
+  ],
+  [
+   "provider ${provider.id} 的 format 必须是 mp3 或 wav，收到 ${JSON.stringify(format)}",
+   "provider ${provider.id}: format должен быть mp3 или wav, получено ${JSON.stringify(format)}"
+  ],
+  [
+   "provider ${provider.id} 的 timeoutMs 必须是正有限数，收到 ${JSON.stringify(timeoutMs)}",
+   "provider ${provider.id}: timeoutMs должен быть положительным конечным числом, получено ${JSON.stringify(timeoutMs)}"
+  ],
+  [
+   "provider ${provider.id} 的 voices 必须是非空数组",
+   "provider ${provider.id}: voices должен быть непустым массивом"
+  ],
+  [
+   "provider ${provider.id} 的 voices 项必须是对象",
+   "provider ${provider.id}: элемент voices должен быть объектом"
+  ],
+  [
+   "provider ${provider.id} 的音色 id 必须是非空且不含 '/' 的字符串，收到 ${JSON.stringify(voice.id)}",
+   "provider ${provider.id}: id голоса должен быть непустой строкой без '/', получено ${JSON.stringify(voice.id)}"
+  ],
+  [
+   "provider ${provider.id} 的音色 ${voice.id} 缺少 name",
+   "provider ${provider.id}: у голоса ${voice.id} нет name"
+  ],
+  [
+   "provider ${provider.id} 的音色 id 重复: ${voice.id}",
+   "provider ${provider.id}: id голоса повторяется: ${voice.id}"
+  ],
+  [
+   "provider id 已被注册: ${def.id}",
+   "id провайдера уже зарегистрирован: ${def.id}"
+  ],
+  [
+   "语音识别 provider 定义必须是对象",
+   "определение provider распознавания речи должно быть объектом"
+  ],
+  [
+   "provider ${provider.id} 的 transcribe 必须是函数",
+   "provider ${provider.id}: transcribe должен быть функцией"
+  ],
+  [
+   "识别 provider id 已被注册: ${def.id}",
+   "id provider распознавания уже зарегистрирован: ${def.id}"
+  ],
+  [
+   "memory provider 定义必须是对象",
+   "определение memory provider должно быть объектом"
+  ],
+  [
+   "不能占用原生实现标识: ",
+   "нельзя занимать идентификатор нативной реализации: "
+  ],
+  [
+   "recall 与 capture 至少要有一个是函数",
+   "recall и capture: хотя бы одно должно быть функцией"
+  ],
+  [
+   "日志缓冲溢出，丢弃 ${dropped$1} 条",
+   "Переполнение буфера журнала, отброшено записей: ${dropped$1}"
+  ],
+  [
+   "「${label}」的 ${key} 非法，已取默认值",
+   "«${label}»: некорректное значение ${key}, взято значение по умолчанию"
+  ],
+  [
+   "「${label}」的 pets 缺失或为空，已取默认宠物列表",
+   "«${label}»: pets отсутствует или пуст, взят список питомцев по умолчанию"
+  ],
+  [
+   "「${label}」的 pets 全部被跳过（id 非法/重复/冲突），已取默认宠物列表",
+   "«${label}»: все pets пропущены (некорректный id, повтор или конфликт), взят список питомцев по умолчанию"
+  ],
+  [
+   "宠物「${id}」的 ${field} 非法，已取默认值",
+   "У питомца «${id}» некорректное значение ${field}, взято значение по умолчанию"
+  ],
+  [
+   "宠物「${id}」的 sizePercent 非法（应为不小于 ${SIZE_PERCENT_MIN} 的数字），已忽略（按默认 ${SIZE_PERCENT_DEFAULT} 处理）",
+   "У питомца «${id}» некорректный sizePercent (нужно число не меньше ${SIZE_PERCENT_MIN}), проигнорировано (используется значение по умолчанию ${SIZE_PERCENT_DEFAULT})"
+  ],
+  [
+   "「${label}」的宠物 id「${id || \"(空)\"}」非法、重复或已存在，已跳过该实例",
+   "«${label}»: id питомца «${id || \"(空)\"}» некорректен, повторяется или уже занят — экземпляр пропущен"
+  ],
+  [
+   "宠物「${id}」缺少 name，已按 id 处理",
+   "У питомца «${id}» нет name, используется id"
+  ],
+  [
+   "宠物「${id}」的 whisperPrompt 非法，已忽略（回落所属条目人设）",
+   "У питомца «${id}» некорректный whisperPrompt, проигнорировано (берётся персонаж записи)"
+  ],
+  [
+   "用户配置已迁移到 JSONC：${legacy} → ${paths.userFile}",
+   "Пользовательский конфиг перенесён в JSONC: ${legacy} → ${paths.userFile}"
+  ],
+  [
+   "dsh-pet: 内置默认配置缺失或解析失败（安装损坏）：",
+   "dsh-pet: встроенный конфиг по умолчанию отсутствует или не разбирается (повреждена установка):"
+  ],
+  [
+   "用户主配置解析失败，已按无用户配置处理：",
+   "Не удалось разобрать основной пользовательский конфиг, работаем без него:"
+  ],
+  [
+   "文件宠物配置解析失败，已跳过：",
+   "Не удалось разобрать конфиг питомца из файла, пропущено:"
+  ],
+  [
+   "dsh-pet: pet「${id}」缺少 name，已按默认 ${id}（宠物 id）处理",
+   "dsh-pet: у pet «${id}» нет name, используется ${id} (id питомца)"
+  ],
+  [
+   "body 必须是 { owner, labels, target? }",
+   "body должен быть { owner, labels, target? }"
+  ],
+  [
+   "owner 必须是 1–${OWNER_MAX} 字符的字符串（禁控制字符）",
+   "owner должен быть строкой из 1–${OWNER_MAX} символов (без управляющих символов)"
+  ],
+  [
+   "labels 必须是非空数组",
+   "labels должен быть непустым массивом"
+  ],
+  [
+   "每个 owner 最多 ${ITEMS_MAX} 项",
+   "На каждый owner — не больше ${ITEMS_MAX} элементов"
+  ],
+  [
+   "每个 label 必须是 1–${LABEL_MAX} 字符的字符串（禁控制字符）",
+   "Каждый label должен быть строкой из 1–${LABEL_MAX} символов (без управляющих символов)"
+  ],
+  [
+   "最多 ${OWNERS_MAX} 个 owner",
+   "Не больше ${OWNERS_MAX} owner"
+  ],
+  [
+   "target 只能是 web / desktop / both（不写 = both）",
+   "target может быть только web / desktop / both (не указан = both)"
+  ],
+  [
+   " 请求失败",
+   " запрос не удался"
+  ],
+  [
+   " 请求超时",
+   " таймаут запроса"
+  ],
+  [
+   " 返回 HTTP ",
+   " вернул HTTP "
+  ],
+  [
+   " 返回的不是 JSON",
+   " вернул не JSON"
+  ],
+  [
+   " 响应读取失败",
+   " не удалось прочитать ответ"
+  ],
+  [
+   "晴",
+   "Ясно"
+  ],
+  [
+   "晴间多云",
+   "В основном ясно"
+  ],
+  [
+   "多云",
+   "Переменная облачность"
+  ],
+  [
+   "阴",
+   "Пасмурно"
+  ],
+  [
+   "雾",
+   "Туман"
+  ],
+  [
+   "雾凇",
+   "Изморозь"
+  ],
+  [
+   "小毛毛雨",
+   "Слабая морось"
+  ],
+  [
+   "毛毛雨",
+   "Морось"
+  ],
+  [
+   "大毛毛雨",
+   "Сильная морось"
+  ],
+  [
+   "冻毛毛雨",
+   "Слабая ледяная морось"
+  ],
+  [
+   "强冻毛毛雨",
+   "Сильная ледяная морось"
+  ],
+  [
+   "小雨",
+   "Небольшой дождь"
+  ],
+  [
+   "中雨",
+   "Дождь"
+  ],
+  [
+   "大雨",
+   "Сильный дождь"
+  ],
+  [
+   "冻雨",
+   "Слабый ледяной дождь"
+  ],
+  [
+   "强冻雨",
+   "Сильный ледяной дождь"
+  ],
+  [
+   "小雪",
+   "Небольшой снег"
+  ],
+  [
+   "中雪",
+   "Снег"
+  ],
+  [
+   "大雪",
+   "Сильный снег"
+  ],
+  [
+   "雪粒",
+   "Снежная крупа"
+  ],
+  [
+   "小阵雨",
+   "Слабый ливень"
+  ],
+  [
+   "阵雨",
+   "Ливень"
+  ],
+  [
+   "强阵雨",
+   "Сильный ливень"
+  ],
+  [
+   "小阵雪",
+   "Слабый снегопад"
+  ],
+  [
+   "强阵雪",
+   "Сильный снегопад"
+  ],
+  [
+   "雷阵雨",
+   "Гроза"
+  ],
+  [
+   "雷阵雨伴冰雹",
+   "Гроза с градом"
+  ],
+  [
+   "强雷阵雨伴冰雹",
+   "Сильная гроза с градом"
+  ],
+  [
+   "未知天气",
+   "Неизвестная погода"
+  ],
+  [
+   "市",
+   ""
+  ],
+  [
+   "缺少 root 参数（素材根）",
+   "Не хватает параметра root (корень ассетов)"
+  ],
+  [
+   "素材根不合法",
+   "Некорректный корень ассетов"
+  ],
+  [
+   "内置条目不能换头像：main 不写入 pet/ 目录",
+   "У встроенной записи нельзя сменить аватар: main не пишется в каталог pet/"
+  ],
+  [
+   "base64 必须是非空字符串",
+   "base64 должен быть непустой строкой"
+  ],
+  [
+   "base64 不合法",
+   "Некорректный base64"
+  ],
+  [
+   "头像超过 768 KiB",
+   "Аватар больше 768 KiB"
+  ],
+  [
+   "头像写入失败",
+   "Не удалось сохранить аватар"
+  ],
+  [
+   "dsh-pet: expected /dsh-pet-7340/character?root=<素材根>",
+   "dsh-pet: ожидается /dsh-pet-7340/character?root=<корень ассетов>"
+  ],
+  [
+   "attachment 必须是对象",
+   "attachment должен быть объектом"
+  ],
+  [
+   "attachment.mediaType 必须是 ${MEDIA_TYPES.join(\" / \")} 之一",
+   "attachment.mediaType должен быть одним из ${MEDIA_TYPES.join(\" / \")}"
+  ],
+  [
+   "attachment.data 必须是非空 base64 字符串",
+   "attachment.data должен быть непустой base64-строкой"
+  ],
+  [
+   "attachment.data 过长（请压缩或降低分辨率）",
+   "attachment.data слишком длинный (сожмите или уменьшите разрешение)"
+  ],
+  [
+   "attachment.data 不是合法的 base64",
+   "attachment.data — некорректный base64"
+  ],
+  [
+   "rounds 必须是 0–200 的整数（不传则用配置）",
+   "rounds должен быть целым числом от 0 до 200 (если не передан — берётся из конфига)"
+  ],
+  [
+   "ts 必须是非负整数（毫秒时间戳）",
+   "ts должен быть неотрицательным целым числом (метка времени в миллисекундах)"
+  ],
+  [
+   "消息为空",
+   "Сообщение пустое"
+  ],
+  [
+   "消息过长（限 2000 字）",
+   "Сообщение слишком длинное (не более 2000 символов)"
+  ],
+  [
+   "当前模式不支持图片（缺少附件服务）",
+   "Текущий режим не поддерживает картинки (нет службы вложений)"
+  ],
+  [
+   "图片过大（上限 ${maxBytes} 字节，请压缩或降低分辨率）",
+   "Картинка слишком большая (максимум ${maxBytes} байт, сожмите или уменьшите разрешение)"
+  ],
+  [
+   "附件服务未返回图片引用",
+   "Служба вложений не вернула ссылку на картинку"
+  ],
+  [
+   "Electron 缓存无效，准备重新下载",
+   "Кэш Electron недействителен, скачиваем заново"
+  ],
+  [
+   "正在下载 Electron ${version}",
+   "Скачиваем Electron ${version}"
+  ],
+  [
+   "Electron 下载 ${percent}% · ${doneMb}/${totalMb}MB",
+   "Загрузка Electron ${percent}% · ${doneMb}/${totalMb}MB"
+  ],
+  [
+   "下载完成（${seconds}s），正在解压",
+   "Загрузка завершена (${seconds}s), распаковываем"
+  ],
+  [
+   "Electron 就绪（${readySeconds}s），正在启动桌宠",
+   "Electron готов (${readySeconds}s), запускаем настольного питомца"
+  ],
+  [
+   "Electron 下载失败：${reason}",
+   "Не удалось скачать Electron: ${reason}"
+  ],
+  [
+   "访问违例",
+   "Нарушение доступа"
+  ],
+  [
+   "断点（沙箱初始化失败）",
+   "Точка останова (не удалось инициализировать песочницу)"
+  ],
+  [
+   "缺少 DLL",
+   "Отсутствует DLL"
+  ],
+  [
+   "DLL 初始化失败",
+   "Не удалось инициализировать DLL"
+  ],
+  [
+   "或设 DSH_PET_RESTART_MAX_FAILURES 提高重试上限后重启。",
+   "Или задайте DSH_PET_RESTART_MAX_FAILURES, чтобы поднять предел повторов, и перезапустите."
+  ],
+  [
+   "换一个 Electron 版本（删掉日志里 electron= 指向的目录，用 DSH_PET_ELECTRON_VERSION 指定可用版本后重启），或用 DSH_PET_ELECTRON_PATH 指向本机能开窗的 electron.exe；${raise}",
+   "Смените версию Electron (удалите каталог, на который указывает electron= в логах, задайте рабочую версию через DSH_PET_ELECTRON_VERSION и перезапустите) или укажите в DSH_PET_ELECTRON_PATH electron.exe, который открывает окно на этой машине; ${raise}"
+  ],
+  [
+   "确认有可用显示环境（DISPLAY / WAYLAND_DISPLAY，无显示时用 Xvfb 并设 DSH_PET_DESKTOP_FORCE=1）；${raise}",
+   "Убедитесь, что доступно окружение вывода (DISPLAY / WAYLAND_DISPLAY; если вывода нет — используйте Xvfb и задайте DSH_PET_DESKTOP_FORCE=1); ${raise}"
+  ],
+  [
+   "用 DSH_PET_ELECTRON_PATH 指向本机能开窗的 Electron；${raise}",
+   "Укажите в DSH_PET_ELECTRON_PATH Electron, который открывает окно на этой машине; ${raise}"
+  ],
+  [
+   "dsh-pet desktop helper: Wayland 会话，强制 XWayland（--ozone-platform=x11）",
+   "dsh-pet desktop helper: сессия Wayland, принудительно XWayland (--ozone-platform=x11)"
+  ],
+  [
+   "dsh-pet desktop helper: 纯 Wayland 无 XWayland，桌面模式的定位/置顶/穿透不可用；请改用 X11 会话",
+   "dsh-pet desktop helper: чистый Wayland без XWayland — позиционирование, поверх окон и прозрачность для кликов в настольном режиме недоступны; используйте сессию X11"
+  ],
+  [
+   "dsh-pet desktop helper 未在 ${timeoutMs}ms 内退出，升级 SIGKILL（${reason}）",
+   "dsh-pet desktop helper не завершился за ${timeoutMs}ms, отправляем SIGKILL (${reason})"
+  ],
+  [
+   "dsh-pet desktop helper 因 Chromium 沙箱初始化失败而秒退（${describeExit(code, null)}），改用 --no-sandbox 重试一次${this.launchIdentity}",
+   "dsh-pet desktop helper сразу завершился из-за сбоя инициализации песочницы Chromium (${describeExit(code, null)}), повторяем с --no-sandbox${this.launchIdentity}"
+  ],
+  [
+   "dsh-pet desktop helper crashed ${this.restartFailures} consecutive times; circuit breaker tripped, no more restarts${this.launchIdentity} · 建议：${crashLoopAdvice(process.platform)}",
+   "dsh-pet desktop helper падал ${this.restartFailures} раз подряд; предохранитель сработал, больше перезапусков не будет${this.launchIdentity} · совет: ${crashLoopAdvice(process.platform)}"
+  ],
+  [
+   "invalid pet config: expected { pets:[{name?,id,size,sizePercent?,balanceEnabled,display,position:{corner,marginX,marginY}}] }（id 为非空字符串且去除首尾空白后唯一；sizePercent 可选，不小于 1 的数字；display 为 web/desktop/both/none 之一；可选顶层 notificationsEnabled / notifyWhenFocused / whisperImageEnabled / chatImageEnabled / chatAnimationEnabled / trayEnabled 布尔；可选宠物布尔 whisperEnabled / workStatusEnabled / fixedEnabled）",
+   "invalid pet config: expected { pets:[{name?,id,size,sizePercent?,balanceEnabled,display,position:{corner,marginX,marginY}}] } (id — непустая строка, уникальная после обрезки пробелов; sizePercent — необязательное число не меньше 1; display — одно из web/desktop/both/none; необязательные булевы поля верхнего уровня notificationsEnabled / notifyWhenFocused / whisperImageEnabled / chatImageEnabled / chatAnimationEnabled / trayEnabled; необязательные булевы поля питомца whisperEnabled / workStatusEnabled / fixedEnabled)"
+  ],
+  [
+   "用户配置无法解析，需确认后重建",
+   "Не удалось разобрать пользовательский конфиг, нужно подтвердить и пересоздать"
+  ],
+  [
+   "pet 必填：要指定操作哪只桌宠",
+   "pet обязателен: укажите, с каким настольным питомцем работать"
+  ],
+  [
+   "display 必须是 web / desktop / both / none：${nextDisplay}",
+   "display должен быть web / desktop / both / none: ${nextDisplay}"
+  ],
+  [
+   "没有这只桌宠：${petId}",
+   "Нет такого настольного питомца: ${petId}"
+  ],
+  [
+   "宠物条目配置文件找不到：${hit.entry}",
+   "Не найден файл конфигурации питомца: ${hit.entry}"
+  ],
+  [
+   "宠物配置非法",
+   "Некорректный конфиг питомца"
+  ],
+  [
+   "pets 非法：必须是该种类的全部实例（至少 1 只），每只 id 唯一，size / balanceEnabled / display / position 齐全合法",
+   "pets некорректны: нужно передать все экземпляры этого вида (минимум 1), с уникальными id и корректными size / balanceEnabled / display / position"
+  ],
+  [
+   "${id}（已被「${owner}」占用）",
+   "${id} (уже занят: «${owner}»)"
+  ],
+  [
+   "entry 必填：要写哪个种类（pet/<名>-config.json 的文件名前缀）",
+   "entry обязателен: какой вид записывать (префикс имени файла pet/<имя>-config.json)"
+  ],
+  [
+   "entry 不能当路径片段用：${entry}",
+   "entry не годится как часть пути: ${entry}"
+  ],
+  [
+   "main 条目请用 PUT /config：它还要带全局字段",
+   "Для main используйте PUT /config: там ещё нужны глобальные поля"
+  ],
+  [
+   "没有这个种类：${entry}",
+   "Нет такого вида: ${entry}"
+  ],
+  [
+   "宠物 id 与其它种类冲突：",
+   "id питомца конфликтует с другими видами: "
+  ],
+  [
+   "宿主未提供退出能力（DSH 内请关闭桌面模式）",
+   "Хост не предоставляет возможность выхода (внутри DSH отключите настольный режим)"
+  ],
+  [
+   "托盘退出",
+   "Выход через трей"
+  ],
+  [
+   "surface 必填：web / desktop / both / any",
+   "surface обязателен: web / desktop / both / any"
+  ],
+  [
+   "name 与 url 只能给一个",
+   "Укажите только одно: name или url"
+  ],
+  [
+   "name 或 url 必须给一个",
+   "Нужно указать name или url"
+  ],
+  [
+   "facing 必须是 left / right",
+   "facing должен быть left / right"
+  ],
+  [
+   "没有这只桌宠：",
+   "Нет такого настольного питомца: "
+  ],
+  [
+   "url 必须是 http/https 的完整地址",
+   "url должен быть полным адресом http/https"
+  ],
+  [
+   "没有这个动画：",
+   "Нет такой анимации: "
+  ],
+  [
+   "text 为空",
+   "text пустой"
+  ],
+  [
+   "image 与 url 只能给一个",
+   "Укажите только одно: image или url"
+  ],
+  [
+   "配图不在表情包池内：",
+   "Картинки нет в наборе мемов: "
+  ],
+  [
+   "duration 必须是 ≥0 的有限数字（毫秒）",
+   "duration должен быть конечным числом ≥0 (миллисекунды)"
+  ],
+  [
+   "这个 owner 没有注册，重新注册即可",
+   "Этот owner не зарегистрирован, просто зарегистрируйте его заново"
+  ],
+  [
+   "x 必须是有限数字",
+   "x должен быть конечным числом"
+  ],
+  [
+   "y 必须是有限数字",
+   "y должен быть конечным числом"
+  ],
+  [
+   "mode 必须是 instant / spring / line",
+   "mode должен быть instant / spring / line"
+  ],
+  [
+   "line 模式的 duration 必须是非负有限数字（毫秒）",
+   "В режиме line duration должен быть неотрицательным конечным числом (миллисекунды)"
+  ],
+  [
+   "angle 必须是有限数字",
+   "angle должен быть конечным числом"
+  ],
+  [
+   "power 必须是大于 0 的有限数字",
+   "power должен быть конечным числом больше 0"
+  ],
+  [
+   "请求体必须是对象：{ x, y, facing }",
+   "Тело запроса должно быть объектом: { x, y, facing }"
+  ],
+  [
+   "x 必须是有限数字（归一化横坐标）",
+   "x должен быть конечным числом (нормализованная координата X)"
+  ],
+  [
+   "y 必须是有限数字（归一化纵坐标）",
+   "y должен быть конечным числом (нормализованная координата Y)"
+  ],
+  [
+   " 的显示模式是 ",
+   " — режим показа: "
+  ],
+  [
+   "；桌面端实况只对 display 含 desktop 的宠物有",
+   "; живой показ на десктопе доступен только питомцам, у которых display включает desktop"
+  ],
+  [
+   "还没收到过这只宠物的桌面端实况（桌面端没起来，或刚重启还没来得及上报）",
+   "От этого питомца ещё не поступало данных с десктопа (десктоп не запущен или ещё не успел отправить их после перезапуска)"
+  ],
+  [
+   "sessionId 必填",
+   "sessionId обязателен"
+  ],
+  [
+   "sessionId 超过 ${MAX_SESSION_ID_CHARS} 字符",
+   "sessionId длиннее ${MAX_SESSION_ID_CHARS} символов"
+  ],
+  [
+   "state 必须是 ${HOST_WORK_STATUS_STATES.join(\" / \")} 之一",
+   "state должен быть одним из ${HOST_WORK_STATUS_STATES.join(\" / \")}"
+  ],
+  [
+   "这只桌宠正被占用，不能睡觉",
+   "Этот питомец сейчас занят, спать нельзя"
+  ],
+  [
+   "这只宠物没有配置睡觉动画（animations.sleep）",
+   "У этого питомца не настроена анимация сна (animations.sleep)"
+  ],
+  [
+   "text 必须是非空字符串，最多 ${TODO_TEXT_MAX} 个字符",
+   "text должен быть непустой строкой, не длиннее ${TODO_TEXT_MAX} символов"
+  ],
+  [
+   "dueAt 必须是毫秒时间戳或 null",
+   "dueAt должен быть меткой времени в миллисекундах или null"
+  ],
+  [
+   "todo id 不合法",
+   "Некорректный id задачи"
+  ],
+  [
+   "text / dueAt / done 至少一个字段不合法",
+   "Хотя бы одно из полей text / dueAt / done некорректно"
+  ],
+  [
+   "没有可更新的字段",
+   "Нет полей для обновления"
+  ],
+  [
+   "没有这条待办",
+   "Такой задачи нет"
+  ],
+  [
+   "dsh-pet: 待办读写失败",
+   "dsh-pet: не удалось прочитать или записать задачи"
+  ],
+  [
+   "与桌宠对话：留空 = 碎碎念一句；输入消息 = 正常对话",
+   "Чат с питомцем: пусто = болтовня в одну строку; сообщение = обычный чат"
+  ],
+  [
+   "没有可交互的桌宠",
+   "Нет питомца для взаимодействия"
+  ],
+  [
+   "已让桌宠碎碎念一句",
+   "Питомец начал болтать"
+  ],
+  [
+   "已发送，桌宠马上回应",
+   "Отправлено, питомец скоро ответит"
+  ],
+  [
+   "选择桌宠（/chat 对话的目标；支持选择框或手输 id/名字）",
+   "Выбор питомца (цель для /chat; можно выбрать из списка или ввести id/имя вручную)"
+  ],
+  [
+   "当前桌宠：",
+   "Текущий питомец: "
+  ],
+  [
+   "（无可交互桌宠）",
+   "(нет питомца для взаимодействия)"
+  ],
+  [
+   "已选择桌宠：",
+   "Выбран питомец: "
+  ],
+  [
+   "「",
+   "«"
+  ],
+  [
+   "」有 ",
+   "» — подходящих питомцев: "
+  ],
+  [
+   " 只桌宠（id：",
+   " (id: "
+  ],
+  [
+   "），请用 id 指定",
+   "), укажите id"
+  ],
+  [
+   "找不到桌宠「",
+   "Питомец не найден: «"
+  ],
+  [
+   "」（id 或名字都行；/pet 回车可打开选择框）",
+   "» (подойдёт id или имя; /pet и Enter откроют список)"
+  ],
+  [
+   "独立模式 AI 未就绪",
+   "Автономный режим: AI не готов"
+  ],
+  [
+   ": 占用锁跳过",
+   ": пропущено — занято"
+  ],
+  [
+   ": 睡觉中",
+   ": спит"
+  ],
+  [
+   ": 错峰队列已满",
+   ": очередь разнесённых болтаний заполнена"
+  ],
+  [
+   "；${due} 只按 ${WHISPER_STAGGER_MS / 1e3}s 间隔依次说",
+   "; ${due} будут говорить по очереди с интервалом ${WHISPER_STAGGER_MS / 1e3}s"
+  ],
+  [
+   "（${skipped.join(\"；\")}）",
+   "(${skipped.join(\"；\")})"
+  ],
+  [
+   "；下一拍 ${next}s",
+   "; следующий такт через ${next}s"
+  ],
+  [
+   "手动触发桌宠余额显示（立即弹出余额气泡）",
+   "Вручную показать баланс питомца (сразу всплывает пузырь с балансом)"
+  ],
+  [
+   "已触发桌宠余额显示",
+   "Показ баланса питомца запущен"
+  ],
+  [
+   "翻翻 {target} 看看嘛",
+   "Глянем, что в {target}, а?"
+  ],
+  [
+   "{target} 里面写了啥呢",
+   "Что же там внутри {target}?"
+  ],
+  [
+   "我先瞅瞅 {target} 哈",
+   "Сначала гляну {target}, ага"
+  ],
+  [
+   "写点东西到 {target}",
+   "Напишу кое-что в {target}"
+  ],
+  [
+   "{target} 马上写出来",
+   "{target} — сейчас напишу"
+  ],
+  [
+   "给 {target} 添点料",
+   "Добавлю немного в {target}"
+  ],
+  [
+   "{target} 得改改啦",
+   "{target} пора подправить"
+  ],
+  [
+   "我来动动 {target} 哦",
+   "Я тут подправлю {target}"
+  ],
+  [
+   "{target} 这里要修一下",
+   "Вот здесь в {target} надо поправить"
+  ],
+  [
+   "{target} 都躲哪儿了呢",
+   "Куда же делся {target}?"
+  ],
+  [
+   "找找 {target} 在不在",
+   "Проверю, на месте ли {target}"
+  ],
+  [
+   "{target} 藏在哪个角落呀",
+   "В каком уголке спрятан {target}?"
+  ],
+  [
+   "{target} 藏哪儿了呢",
+   "Где же спрятан {target}?"
+  ],
+  [
+   "搜搜 {target} 在哪",
+   "Поищу, где {target}"
+  ],
+  [
+   "哪儿有 {target} 呀",
+   "Где же {target}?"
+  ],
+  [
+   "给你看 {target} 哦",
+   "Смотри, вот {target}"
+  ],
+  [
+   "{target} 拿来给你瞧瞧",
+   "{target} — держи, посмотри"
+  ],
+  [
+   "喏，{target} 在这儿",
+   "Вот, {target} здесь"
+  ],
+  [
+   "学个新本事 {target}",
+   "Новый приём: {target}"
+  ],
+  [
+   "{target} 这招得记住",
+   "Этот приём {target} надо запомнить"
+  ],
+  [
+   "把 {target} 学起来",
+   "Выучить {target}"
+  ],
+  [
+   "叫人搭把手：{target}",
+   "Позову помощника: {target}"
+  ],
+  [
+   "让帮手去看看 {target}",
+   "Пусть помощник глянет {target}"
+  ],
+  [
+   "{target} 交给帮手了",
+   "{target} отдан помощнику"
+  ],
+  [
+   "翻翻代码看看",
+   "Покопаюсь в коде"
+  ],
+  [
+   "这 {target} 长啥样呀",
+   "Как выглядит {target}?"
+  ],
+  [
+   "让我瞧瞧 {target} 呗",
+   "Дай-ка взгляну на {target}"
+  ],
+  [
+   "{target} 是张什么图呢",
+   "Что за картинка {target}?"
+  ],
+  [
+   "看看这张图是啥",
+   "Гляну, что за картинка"
+  ],
+  [
+   "写点东西进去",
+   "Напишу туда кое-что"
+  ],
+  [
+   "这里得改改",
+   "Тут надо подправить"
+  ],
+  [
+   "找找东西在哪",
+   "Поищу, где это"
+  ],
+  [
+   "到处翻翻看",
+   "Поищу повсюду"
+  ],
+  [
+   "拿个东西给你看",
+   "Кое-что покажу тебе"
+  ],
+  [
+   "学个新本事",
+   "Освою новое умение"
+  ],
+  [
+   "叫人来搭把手",
+   "Позову помощников"
+  ],
+  [
+   "把活排个序，开工咯",
+   "Разложу дела по порядку, за работу!"
+  ],
+  [
+   "几件事一起安排上",
+   "Запущу несколько дел сразу"
+  ],
+  [
+   "按顺序一件件来",
+   "Сделаю по очереди, по одному"
+  ],
+  [
+   "把活排一排",
+   "Расставлю дела по порядку"
+  ],
+  [
+   "我去查查 {target}",
+   "Пойду проверю {target}"
+  ],
+  [
+   "{target} 得搜搜才知道",
+   "{target} ещё поискать надо"
+  ],
+  [
+   "上网问问 {target} 吧",
+   "Спрошу в интернете про {target}"
+  ],
+  [
+   "上网查查",
+   "Поищу в интернете"
+  ],
+  [
+   "去 {target} 瞅瞅有啥",
+   "Гляну, что есть на {target}"
+  ],
+  [
+   "{target} 这页我翻翻",
+   "{target} — эту страничку я пролистаю"
+  ],
+  [
+   "看看 {target} 上写了啥",
+   "Посмотрю, что написано на {target}"
+  ],
+  [
+   "去网上看看",
+   "Гляну в интернете"
+  ],
+  [
+   "这工具是干嘛的",
+   "Что это за инструмент"
+  ],
+  [
+   "跑一下 {cmd} 咯",
+   "Запущу-ка {cmd}"
+  ],
+  [
+   "{cmd} 跑起来了",
+   "{cmd} запущен"
+  ],
+  [
+   "让 {cmd} 干点活",
+   "Пусть {cmd} поработает"
+  ],
+  [
+   "跑一个命令咯",
+   "Выполню команду"
+  ],
+  [
+   "先把位置挪一挪",
+   "Сначала перейду в другое место"
+  ],
+  [
+   "切到那个目录去",
+   "Перейду в тот каталог"
+  ],
+  [
+   "挪个地方继续干活",
+   "Сменю место и продолжу работу"
+  ],
+  [
+   "看看这儿都有啥",
+   "Посмотрю, что тут есть"
+  ],
+  [
+   "这层都有什么东西",
+   "Что лежит на этом уровне"
+  ],
+  [
+   "翻翻这里有没有",
+   "Пороюсь тут, есть ли что"
+  ],
+  [
+   "把内容亮出来瞧瞧",
+   "Выведу содержимое на свет"
+  ],
+  [
+   "看看里头写了什么",
+   "Посмотрю, что внутри написано"
+  ],
+  [
+   "读读这份内容",
+   "Прочитаю содержимое"
+  ],
+  [
+   "建个新文件夹",
+   "Создам новую папку"
+  ],
+  [
+   "腾个地方出来",
+   "Освобожу местечко"
+  ],
+  [
+   "新开一个目录",
+   "Создам новый каталог"
+  ],
+  [
+   "把不要的清掉",
+   "Уберу лишнее"
+  ],
+  [
+   "这份就别留了",
+   "Этого больше не будет"
+  ],
+  [
+   "清理一下这些",
+   "Почищу вот это"
+  ],
+  [
+   "把东西挪个地儿",
+   "Перенесу вещи в другое место"
+  ],
+  [
+   "换个位置放",
+   "Переложу в другое место"
+  ],
+  [
+   "挪到那边去",
+   "Перенесу туда"
+  ],
+  [
+   "抄一份留着",
+   "Сниму копию на память"
+  ],
+  [
+   "复制一份备用",
+   "Скопирую про запас"
+  ],
+  [
+   "再备一份",
+   "Ещё одну копию"
+  ],
+  [
+   "去问问接口有没有人",
+   "Спрошу у API, есть ли кто"
+  ],
+  [
+   "敲敲门看看通不通",
+   "Постучусь, проверю связь"
+  ],
+  [
+   "请求一下那个地址",
+   "Запрошу тот адрес"
+  ],
+  [
+   "换到那个分支瞧瞧",
+   "Переключусь на ту ветку"
+  ],
+  [
+   "切个分支看看",
+   "Сменю ветку и гляну"
+  ],
+  [
+   "换条路继续走",
+   "Пойду другой дорогой"
+  ],
+  [
+   "折腾折腾 git 仓库",
+   "Поковыряюсь в git-репозитории"
+  ],
+  [
+   "跟 git 打个交道",
+   "Пообщаюсь с git"
+  ],
+  [
+   "git 这边动一动",
+   "Что-то сделаю в git"
+  ],
+  [
+   "看看现在改了些什么",
+   "Посмотрю, что изменилось"
+  ],
+  [
+   "查查工作区干不干净",
+   "Проверю, чисто ли в рабочей области"
+  ],
+  [
+   "目前是啥状况呢",
+   "Что сейчас творится"
+  ],
+  [
+   "瞅瞅这次到底改哪了",
+   "Гляну, что именно поменялось"
+  ],
+  [
+   "到底动了哪些地方呀",
+   "Что же там поменяли"
+  ],
+  [
+   "对比看看都改了啥",
+   "Сравню и посмотрю изменения"
+  ],
+  [
+   "让我康康你的提交历史",
+   "Дай гляну историю коммитов"
+  ],
+  [
+   "翻翻最近都提交了啥",
+   "Посмотрю, что коммитили в последнее время"
+  ],
+  [
+   "看看这些天干了什么",
+   "Гляну, что делалось в эти дни"
+  ],
+  [
+   "先把这些攒起来",
+   "Сначала соберу это вместе"
+  ],
+  [
+   "好东西先收进去",
+   "Полезное пока сложу внутрь"
+  ],
+  [
+   "把改动的都登记上",
+   "Отмечу все изменения"
+  ],
+  [
+   "代码得保存好才行",
+   "Код надо бы сохранить"
+  ],
+  [
+   "打个提交，记一笔",
+   "Сделаю коммит, зафиксирую"
+  ],
+  [
+   "先存一份再说",
+   "Сначала сохраню одну копию"
+  ],
+  [
+   "该推上去了吧，我来",
+   "Пора запушить, давай я"
+  ],
+  [
+   "推送一下，交给我",
+   "Запушу, доверься мне"
+  ],
+  [
+   "该让远端知道了",
+   "Пора сообщить удалённому"
+  ],
+  [
+   "拉一下最新的过来",
+   "Подтяну свеженькое"
+  ],
+  [
+   "把远端的新东西拿回来",
+   "Заберу новое с удалённого"
+  ],
+  [
+   "先同步一下再说",
+   "Сначала синхронизируюсь"
+  ],
+  [
+   "先问问远端有没有新东西",
+   "Спрошу у удалённого, что нового"
+  ],
+  [
+   "悄悄看一眼远端",
+   "Тихонько загляну в удалённый"
+  ],
+  [
+   "拉个最新状态下来",
+   "Стяну свеженькое состояние"
+  ],
+  [
+   "看看都有哪些分支",
+   "Гляну, какие есть ветки"
+  ],
+  [
+   "理理这些分支",
+   "Разберусь с этими ветками"
+  ],
+  [
+   "新建个分支备用",
+   "Заведу ветку про запас"
+  ],
+  [
+   "把两边合到一起",
+   "Сведу обе стороны вместе"
+  ],
+  [
+   "合并一下，别打架",
+   "Смержу, только не деритесь"
+  ],
+  [
+   "这两条线该合了",
+   "Эти две линии пора свести"
+  ],
+  [
+   "把历史重新捋一捋",
+   "Причешу историю заново"
+  ],
+  [
+   "重新排一下顺序",
+   "Перестрою всё по порядку"
+  ],
+  [
+   "理一理提交顺序",
+   "Разложу коммиты по порядку"
+  ],
+  [
+   "先把改动收起来",
+   "Сначала приберу изменения"
+  ],
+  [
+   "这些先搁一边",
+   "Это пока отложу в сторону"
+  ],
+  [
+   "暂时藏起来一下",
+   "Ненадолго спрячу"
+  ],
+  [
+   "把整个仓库搬回来",
+   "Перетащу весь репозиторий"
+  ],
+  [
+   "照着一份抄下来",
+   "Скопирую с образца"
+  ],
+  [
+   "把这份拿下来瞧瞧",
+   "Скачаю и гляну"
+  ],
+  [
+   "把刚才的退回去",
+   "Откачу только что сделанное"
+  ],
+  [
+   "撤销一下这几步",
+   "Отменю эти шаги"
+  ],
+  [
+   "回到之前的样子",
+   "Вернусь к прежнему виду"
+  ],
+  [
+   "给这次打个标记",
+   "Поставлю отметку на это"
+  ],
+  [
+   "贴个版本标签",
+   "Наклею ярлык версии"
+  ],
+  [
+   "记个里程碑",
+   "Отмечу веху"
+  ],
+  [
+   "\\n\\n[动作] 回复结尾可选做一个动作给用户看，从下列清单里挑最贴合当前语境的：\\n",
+   "\\n\\n[动作] В конце ответа можно показать пользователю действие — выбери из списка ниже самое уместное для текущего момента:\\n"
+  ],
+  [
+   "\\n挑中就在回复最后另起一行写 [动作:名称]（名称原样照抄）；没有合适的就完全不要写这个标记。",
+   "\\nЕсли выбрал — в самом конце ответа с новой строки напиши [动作:название] (название скопируй как есть); если ничего не подходит, эту пометку вообще не пиши."
+  ],
+  [
+   "生成已取消",
+   "Генерация отменена"
+  ],
+  [
+   "输出达到上限，未产出正文",
+   "Достигнут лимит вывода, текста нет"
+  ],
+  [
+   "模型未返回文本",
+   "Модель не вернула текст"
+  ],
+  [
+   "未提供失败原因",
+   "Причина сбоя не указана"
+  ],
+  [
+   "深夜",
+   "поздняя ночь"
+  ],
+  [
+   "晚上",
+   "вечер"
+  ],
+  [
+   "傍晚",
+   "сумерки"
+  ],
+  [
+   "下午",
+   "после обеда"
+  ],
+  [
+   "中午",
+   "полдень"
+  ],
+  [
+   "上午",
+   "до полудня"
+  ],
+  [
+   "早上",
+   "утро"
+  ],
+  [
+   "清晨",
+   "раннее утро"
+  ],
+  [
+   "凌晨",
+   "глубокая ночь"
+  ],
+  [
+   "星期日",
+   "воскресенье"
+  ],
+  [
+   "星期一",
+   "понедельник"
+  ],
+  [
+   "星期二",
+   "вторник"
+  ],
+  [
+   "星期三",
+   "среда"
+  ],
+  [
+   "星期四",
+   "четверг"
+  ],
+  [
+   "星期五",
+   "пятница"
+  ],
+  [
+   "星期六",
+   "суббота"
+  ],
+  [
+   "周末",
+   "выходной"
+  ],
+  [
+   "工作日",
+   "будний день"
+  ],
+  [
+   "情人节",
+   "День святого Валентина"
+  ],
+  [
+   "跨年夜",
+   "Новогодняя ночь"
+  ],
+  [
+   "愚人节",
+   "День смеха"
+  ],
+  [
+   "青年节",
+   "День молодёжи"
+  ],
+  [
+   "除夕",
+   "Канун Нового года"
+  ],
+  [
+   "元宵节",
+   "Праздник фонарей"
+  ],
+  [
+   "春节",
+   "Китайский Новый год"
+  ],
+  [
+   "大年初一",
+   "первый день Китайского Нового года"
+  ],
+  [
+   "中秋节",
+   "Праздник середины осени"
+  ],
+  [
+   "国庆节",
+   "День образования КНР"
+  ],
+  [
+   "元旦",
+   "Новый год"
+  ],
+  [
+   "新年第一天",
+   "первый день нового года"
+  ],
+  [
+   "端午节",
+   "Праздник драконьих лодок"
+  ],
+  [
+   "清明节",
+   "День поминовения"
+  ],
+  [
+   "劳动节",
+   "День труда"
+  ],
+  [
+   "儿童节",
+   "День защиты детей"
+  ],
+  [
+   "七夕",
+   "Праздник Циси"
+  ],
+  [
+   "中元节",
+   "Праздник голодных духов"
+  ],
+  [
+   "龙抬头",
+   "Дракон поднимает голову"
+  ],
+  [
+   "重阳节",
+   "Праздник двойной девятки"
+  ],
+  [
+   "腊八节",
+   "Праздник Лаба"
+  ],
+  [
+   "小年",
+   "Малый Новый год"
+  ],
+  [
+   "寒假",
+   "зимние каникулы"
+  ],
+  [
+   "暑假",
+   "летние каникулы"
+  ],
+  [
+   "妇女节",
+   "8 Марта"
+  ],
+  [
+   "教师节",
+   "День учителя"
+  ],
+  [
+   "建党节",
+   "День образования КПК"
+  ],
+  [
+   "建军节",
+   "День армии"
+  ],
+  [
+   "万圣夜",
+   "Хэллоуин"
+  ],
+  [
+   "平安夜",
+   "Сочельник"
+  ],
+  [
+   "圣诞节",
+   "Рождество"
+  ],
+  [
+   "明天就是",
+   "уже завтра "
+  ],
+  [
+   "快要过",
+   "скоро "
+  ],
+  [
+   "了",
+   ""
+  ],
+  [
+   "今天是",
+   "сегодня "
+  ],
+  [
+   "假期最后一天了",
+   " — уже последний день"
+  ],
+  [
+   "还在",
+   ""
+  ],
+  [
+   "假期里",
+   " ещё в самом разгаре"
+  ],
+  [
+   "刚过完",
+   " уже позади"
+  ],
+  [
+   "这么快就过完了",
+   " — как быстро всё прошло"
+  ],
+  [
+   "明天就放",
+   "уже завтра начнутся "
+  ],
+  [
+   "快要放",
+   "скоро начнутся "
+  ],
+  [
+   "开始了",
+   " начались"
+  ],
+  [
+   "快结束了",
+   " скоро закончатся"
+  ],
+  [
+   "正在放",
+   "сейчас идут "
+  ],
+  [
+   "刚结束",
+   " уже закончились"
+  ],
+  [
+   "外面的天气这次没查到，主人问起就说不知道、别编",
+   "Погоду на улице в этот раз не узнали — если хозяин спросит, скажи, что не знаешь, и не выдумывай"
+  ],
+  [
+   "外面",
+   "на улице "
+  ],
+  [
+   "，气温 ",
+   ", температура "
+  ],
+  [
+   "°C，体感 ",
+   "°C, ощущается как "
+  ],
+  [
+   "°C，湿度 ",
+   "°C, влажность "
+  ],
+  [
+   "%，风速 ",
+   "%, ветер "
+  ],
+  [
+   "你在",
+   "твоё местоположение: "
+  ],
+  [
+   "（按网络粗估，不一定准），",
+   "(примерно по сети, может быть неточно), "
+  ],
+  [
+   "，",
+   ", "
+  ],
+  [
+   "【当下】",
+   "【Сейчас】"
+  ],
+  [
+   "现在是",
+   "сейчас "
+  ],
+  [
+   "年",
+   "-"
+  ],
+  [
+   "星期?",
+   "день недели?"
+  ],
+  [
+   "。这只是背景，不必刻意报时，也别句句都提节日",
+   ". Это просто фон — не надо специально называть время и не обязательно в каждой фразе упоминать праздники"
+  ],
+  [
+   "或天气",
+   " или погоду"
+  ],
+  [
+   "——多数时候正常说话就好，真贴切时才顺口带一句。",
+   " — в большинстве случаев просто говори как обычно; добавляй это, только если действительно к месту."
+  ],
+  [
+   "\\n\\n[配图] 回复结尾可选附一张表情包给用户看，从下列清单里挑最贴合当前语境的：\\n",
+   "\\n\\n[Картинка] В конце ответа можно по желанию приложить пользователю мем — выбери из списка ниже самый подходящий к текущему контексту:\\n"
+  ],
+  [
+   "\\n挑中就在回复最后另起一行写 [图:名称]（名称原样照抄）；没有合适的就完全不要写这个标记。",
+   "\\nЕсли выбрал — в самом конце ответа с новой строки напиши [Мем:имя] (имя скопируй как есть); если ничего не подходит, вообще не пиши этот маркер."
+  ],
+  [
+   "当前对话未配置模型",
+   "Для текущего чата не задана модель"
+  ],
+  [
+   "LLM 服务不可用",
+   "Сервис LLM недоступен"
+  ],
+  [
+   "dsh-pet: 对话用 ${modelLabel(sel)} 生成失败（${result.message ?? result.reason}），回落到 ${modelLabel(candidates[i + 1])}",
+   "dsh-pet: не удалось сгенерировать ответ чата через ${modelLabel(sel)} (${result.message ?? result.reason}), переключаюсь на ${modelLabel(candidates[i + 1])}"
+  ],
+  [
+   "【历史】对话记录里，主人的话前面标着 [月日 时:分]，那是那句话发生的时刻；它只是记录里的时间标注，不是你的说话格式。判断“多久以前”“隔了几天”时按它换算，别把隔了很久的话当成刚说过的。你的回复直接从正文开始，不要写时间、不要加方括号前缀。",
+   "【История】В истории чата перед словами хозяина стоит метка [дата время] — это момент, когда они были сказаны; это лишь отметка времени в записи, а не твой формат речи. Оценивая «как давно» и «сколько дней прошло», считай по ней и не принимай давние реплики за только что сказанное. Начинай ответ сразу с текста: не пиши время и не добавляй префикс в квадратных скобках."
+  ],
+  [
+   "你的名字是“",
+   "Твоё имя — «"
+  ],
+  [
+   "”。",
+   "»."
+  ],
+  [
+   "随便说一句日常碎碎念，一句就好，20 字以内。",
+   "Скажи что-нибудь из повседневной болтовни, одну фразу, не больше 20 слов."
+  ],
+  [
+   "你正在睡觉，随便嘟囔一句梦话，一句就好，20 字以内；含糊、半梦半醒，不要清醒地回应任何人。",
+   "Ты спишь — пробормочи что-нибудь во сне, одну фразу, не больше 20 слов; невнятно, в полусне, не отвечай никому осознанно."
+  ],
+  [
+   "随便说一句日常碎碎念，一句就好，20 字以内。\\n这次会配一张表情包一起显示，图的内容是：",
+   "Скажи что-нибудь из повседневной болтовни, одну фразу, не больше 20 слов.\\nВ этот раз вместе с фразой покажут мем — на нём: "
+  ],
+  [
+   "（",
+   " ("
+  ],
+  [
+   "）。\\n请让这句话和这张图的情绪/场景自然契合，像是配合画面说出来的；不要描述画面本身。",
+   ").\\nПусть эта фраза естественно совпадает с настроением и сценой картинки, будто сказана под неё; само изображение не описывай."
+  ],
+  [
+   "dsh-pet: 碎碎念用 ${modelLabel(sel)} 生成失败（${result.message ?? result.reason}），回落到 ${modelLabel(candidates[i + 1])}",
+   "dsh-pet: не удалось сгенерировать болтовню через ${modelLabel(sel)} (${result.message ?? result.reason}), переключаюсь на ${modelLabel(candidates[i + 1])}"
+  ],
+  [
+   "dsh-pet: 记忆文件无法解析（对话将从头开始）：${memoryPath}（${e instanceof Error ? e.message : String(e)}）",
+   "dsh-pet: не удалось разобрать файл памяти (чат начнётся с начала): ${memoryPath} (${e instanceof Error ? e.message : String(e)})"
+  ],
+  [
+   "表情包不在池内：",
+   "Мема нет в пуле: "
+  ],
+  [
+   "，配图=${result.image}",
+   ", иллюстрация=${result.image}"
+  ],
+  [
+   "（清空）",
+   " (очищено)"
+  ],
+  [
+   "占用已过期（没有及时续期）",
+   "Захват истёк (не продлили вовремя)"
+  ],
+  [
+   "占用已被释放",
+   "Захват снят"
+  ],
+  [
+   "占用已被用户接管（拖拽/点击/隐藏/关闭）",
+   "Захват перехвачен пользователем (перетаскивание/клик/скрытие/закрытие)"
+  ],
+  [
+   "lock 不是当前生效的占用编号",
+   "lock — не действующий номер захвата"
+  ],
+  [
+   "ttl 必须是 ${LOCK_MIN_TTL_MS}~${LOCK_MAX_TTL_MS} 之间的有限数字（毫秒）",
+   "ttl должен быть конечным числом в диапазоне ${LOCK_MIN_TTL_MS}~${LOCK_MAX_TTL_MS} (в миллисекундах)"
+  ],
+  [
+   "这只桌宠正被占用，必须带 lock=<lockId>",
+   "Настольный питомец сейчас занят — нужен lock=<lockId>"
+  ],
+  [
+   "lockId 必须是字符串",
+   "lockId должен быть строкой"
+  ],
+  [
+   "这只桌宠已被占用",
+   "Настольный питомец уже занят"
+  ],
+  [
+   "lockId 与 force 只能给一个",
+   "Укажите только одно: lockId или force"
+  ],
+  [
+   "lockId 或 force 必须给一个",
+   "Нужно указать одно из двух: lockId или force"
+  ],
+  [
+   "桌宠正在睡觉，先叫醒它",
+   "Питомец спит — сначала разбудите его"
+  ],
+  [
+   "，不满足 surface=",
+   ", не соответствует surface="
+  ],
+  [
+   "「${label}」到点啦，记得处理",
+   "«${label}» — уже пора, не забудь!"
+  ],
+  [
+   "「${label}」已经逾期${spanText(now - dueAt)}啦，记得处理",
+   "«${label}» — просрочено на ${spanText(now - dueAt)}, не забудь!"
+  ],
+  [
+   "「${label}」还有${spanText(dueAt - now)}就到点啦",
+   "«${label}» — осталось ${spanText(dueAt - now)} до срока"
+  ],
+  [
+   "海星",
+   "Морская звезда"
+  ],
+  [
+   "女声",
+   "женский голос"
+  ],
+  [
+   "暗潮",
+   "Тёмный прилив"
+  ],
+  [
+   "男声",
+   "мужской голос"
+  ],
+  [
+   "DSH 语音插件",
+   "Голосовой плагин DSH"
+  ],
+  [
+   "依赖未导出 EdgeTTS",
+   "Зависимость не экспортирует EdgeTTS"
+  ],
+  [
+   "晓晓",
+   "Сяосяо"
+  ],
+  [
+   "女 · 通用",
+   "жен. · универсальный"
+  ],
+  [
+   "晓伊",
+   "Сяои"
+  ],
+  [
+   "女 · 活泼",
+   "жен. · живой"
+  ],
+  [
+   "云希",
+   "Юньси"
+  ],
+  [
+   "男 · 年轻",
+   "муж. · молодой"
+  ],
+  [
+   "云健",
+   "Юньцзянь"
+  ],
+  [
+   "男 · 沉稳",
+   "муж. · спокойный"
+  ],
+  [
+   "）。该变量必须在 spawn 前删除（见 src/host/helper-process.ts 的 helperSpawnEnv），",
+   "). Эту переменную нужно удалить до spawn (см. helperSpawnEnv в src/host/helper-process.ts),"
+  ],
+  [
+   "运行期再删无效，设成空串会让 Electron 直接 abort。原始错误：",
+   "Удалять её во время работы бесполезно, а пустая строка заставит Electron сразу abort. Исходная ошибка: "
+  ],
+  [
+   "（写缓存失败，下次启动会再自查）",
+   " (не удалось записать кэш, при следующем запуске проверим ещё раз)"
+  ],
+  [
+   "(async () => ({\n          hasBridge: typeof window.petBridge !== 'undefined',\n          hasSetInteractive: typeof window.petBridge?.setInteractive === 'function',\n          viewport: window.innerWidth + 'x' + window.innerHeight,\n          dpr: window.devicePixelRatio,\n          debug: window.__dshPetDebug || null,\n          sprites: document.querySelectorAll('.pet-sprite').length,\n          errorVisible: document.getElementById('pet-error').classList.contains('visible'),\n          errorText: document.getElementById('pet-error').textContent,\n          firstBubble: (document.querySelector('.pet-bubble.is-on') || { textContent: '' }).textContent.slice(0, 120),\n          hitCursor: (function () {\n            var hit = document.querySelector('.pet-hit');\n            return hit ? getComputedStyle(hit).cursor : '';\n          })(),\n          dragTransform: (function () {\n            var hit = document.querySelector('.pet-hit');\n            var stage = document.querySelector('.pet-stage');\n            if (!hit || !stage) return 'no-sprite';\n            var out = { idle: stage.style.transform };\n            hit.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, clientX: 120, clientY: 120, screenX: 120, screenY: 120, pointerId: 91 }));\n            out.duringClick = stage.style.transform;\n            hit.dispatchEvent(new PointerEvent('pointerup', { bubbles: true, clientX: 120, clientY: 120, screenX: 120, screenY: 120, pointerId: 91 }));\n            out.afterClick = stage.style.transform;\n            hit.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, clientX: 200, clientY: 200, screenX: 200, screenY: 200, pointerId: 92 }));\n            hit.dispatchEvent(new PointerEvent('pointermove', { bubbles: true, clientX: 280, clientY: 240, screenX: 280, screenY: 240, pointerId: 92 }));\n            out.duringDrag = stage.style.transform;\n            window.dispatchEvent(new PointerEvent('pointerup', { bubbles: true, clientX: 280, clientY: 240, screenX: 280, screenY: 240, pointerId: 92 }));\n            out.afterDrag = stage.style.transform;\n            return out;\n          })(),\n          releaseKeptPosition: await (async function () {\n            // 独立不变量：把宠物先拖到工作区内的固定安全点（600,300），松手后窗口位置必须原地不动。\n            // 拖拽抛掷物理（弹簧跟手+甩抛）下：指针长距跳跃后弹簧需要 ~0.3s 收敛，\n            // 松手前停留超过 RELEASE_STALE_MS(150ms) 判为「温柔放下」（估速 null，不抛掷）——\n            // 所以先等弹簧到位、再停留才松手，只测\"释放瞬间是否位移\"。\n            var d = window.__dshPetDebug;\n            var hit = document.querySelector('.pet-hit');\n            if (!d || !d.dragPos || !hit) return null;\n            var P = { x: d.dragPos.x, y: d.dragPos.y };\n            var T = { x: 600, y: 300 }; // 目标窗口左上角（1708×1020 工作区内，远离四边）\n            var upX = 1000 + (T.x - P.x);\n            var upY = 600 + (T.y - P.y);\n            var sleep = function (ms) {\n              return new Promise(function (r) {\n                setTimeout(r, ms);\n              });\n            };\n            hit.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, clientX: 1000, clientY: 600, screenX: 1000, screenY: 600, pointerId: 93 }));\n            hit.dispatchEvent(new PointerEvent('pointermove', { bubbles: true, clientX: upX, clientY: upY, screenX: upX, screenY: upY, pointerId: 93 }));\n            await sleep(400); // 弹簧跟随收敛\n            var during = { x: d.dragPos.x, y: d.dragPos.y };\n            await sleep(200); // 轨迹过期 → 估速 null → 温柔放下（不抛掷）\n            window.dispatchEvent(new PointerEvent('pointerup', { bubbles: true, clientX: upX, clientY: upY, screenX: upX, screenY: upY, pointerId: 93 }));\n            await sleep(80); // 释放处理完成\n            var released = d.lastDragRelease ? { x: d.lastDragRelease.x, y: d.lastDragRelease.y } : null;\n            return {\n              during: during,\n              released: released,\n              kept: !!(released && Math.abs(released.x - during.x) <= 1 && Math.abs(released.y - during.y) <= 1),\n            };\n          })(),\n          interactiveFlip: (function () {\n            // 点击穿透命中判定：光标在命中区内→可交互；移出→穿透；拖拽中（pointer 已捕获）→强制可交互。\n            // hitRect 是 sprite 坐标，mousemove 用窗口坐标——测试事件需加上本体在窗口内的偏移 winOffset。\n            var d = window.__dshPetDebug;\n            var hit = document.querySelector('.pet-hit');\n            if (!d || !d.hitRect || !d.winOffset || !hit) return null;\n            var r = d.hitRect;\n            var m = d.winOffset;\n            var xIn = m.x + r.x + r.w / 2;\n            var yIn = m.y + r.y + r.h / 2;\n            var xOut = Math.max(0, m.x + r.x - 20);\n            var yOut = Math.max(0, m.y + r.y - 20);\n            var out = {};\n            window.dispatchEvent(new MouseEvent('mousemove', { clientX: xIn, clientY: yIn, screenX: xIn, screenY: yIn }));\n            out.inside = d.interactive === true;\n            window.dispatchEvent(new MouseEvent('mousemove', { clientX: xOut, clientY: yOut, screenX: xOut, screenY: yOut }));\n            out.outside = d.interactive === false;\n            hit.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, clientX: xIn, clientY: yIn, screenX: xIn, screenY: yIn, pointerId: 94 }));\n            window.dispatchEvent(new MouseEvent('mousemove', { clientX: xOut, clientY: yOut, screenX: xOut, screenY: yOut }));\n            out.duringDragForced = d.interactive === true;\n            window.dispatchEvent(new PointerEvent('pointerup', { bubbles: true, clientX: xOut, clientY: yOut, screenX: xOut, screenY: yOut, pointerId: 94 }));\n            return out;\n          })(),\n          videoSrcA: (document.querySelectorAll('.pet-sprite video')[0] || { src: '' }).src,\n          videoSrcB: (document.querySelectorAll('.pet-sprite video')[1] || { src: '' }).src,\n          // 右键菜单自检：在命中区派发 contextmenu → 校验菜单挂载/根文案/子面板/运行错误\n          menuSmoke: await (async function () {\n            // 前面 drag/release/interactive 测试刚拖过宠：justDragged 100ms 内屏蔽右键，\n            // 真实用户不会拖完立刻右键——先等 250ms 消除该时序影响\n            await new Promise(function (resolve) {\n              setTimeout(resolve, 250);\n            });\n            var hit = document.querySelector('.pet-hit');\n            var d = window.__dshPetDebug;\n            if (!hit || !d) return null;\n            var errsBefore = (d.errors || []).length;\n            try {\n              hit.dispatchEvent(\n                new MouseEvent('contextmenu', { bubbles: true, cancelable: true, button: 2, clientX: 400, clientY: 260, screenX: 400, screenY: 260 }),\n              );\n            } catch (err) {\n              return { threw: String(err), menuMounted: false };\n            }\n            var menu = document.querySelector('.dsh-pet-menu');\n            var out = {\n              threw: null,\n              menuMounted: !!menu,\n              menuOpen: d.menuOpen === true,\n              rootText: menu ? menu.textContent.slice(0, 60) : '',\n              errsNew: (d.errors || []).length - errsBefore,\n            };\n            if (menu) {\n              var branch = menu.querySelector('.dsh-pet-menu-branch');\n              if (branch) {\n                branch.dispatchEvent(new MouseEvent('mouseenter', { bubbles: false, relatedTarget: menu }));\n                var panels = Array.prototype.slice.call(\n                  menu.querySelectorAll('.dsh-pet-menu-column'),\n                );\n                var visible = function () {\n                  return panels.filter(function (p) {\n                    return p.style.display !== 'none';\n                  });\n                };\n                out.panelCount = panels.length;\n                out.lvl2AfterHoverRoot = visible().length;\n                // 二级：悬停「动作」下的第一个分类 → 打开三级面板（具体动画）\n                var panel1 = visible().filter(function (p) {\n                  return p !== panels[0];\n                })[0];\n                if (panel1) {\n                  var cat = panel1.querySelector('.dsh-pet-menu-branch');\n                  if (cat) {\n                    cat.dispatchEvent(new MouseEvent('mouseenter', { bubbles: false, relatedTarget: panel1 }));\n                    await new Promise(function (resolve) {\n                      setTimeout(resolve, 50);\n                    });\n                    out.lvl3AfterHoverCat = visible().length;\n                    // 重放用户路径：鼠标从分类项移向三级面板（先离开分类项进入 4px 缝隙，\n                    // 再进入三级面板）——缝隙里 mouseleave 会排 160ms 关闭定时器\n                    cat.dispatchEvent(\n                      new MouseEvent('mouseleave', { bubbles: false, relatedTarget: document.body }),\n                    );\n                    await new Promise(function (resolve) {\n                      setTimeout(resolve, 60);\n                    });\n                    var panel2 = visible()[visible().length - 1];\n                    if (panel2) {\n                      panel2.dispatchEvent(new MouseEvent('mouseenter', { bubbles: false }));\n                    }\n                    await new Promise(function (resolve) {\n                      setTimeout(resolve, 220);\n                    });\n                    out.lvl3SurvivedAfterReenter = visible().length;\n                    // 极端情况：缝隙停留超过关闭延时（鼠标犹豫）\n                    cat.dispatchEvent(\n                      new MouseEvent('mouseleave', { bubbles: false, relatedTarget: document.body }),\n                    );\n                    await new Promise(function (resolve) {\n                      setTimeout(resolve, 260);\n                    });\n                    out.lvl3AfterGapHover = visible().length;\n                  }\n                }\n              }\n            }\n            return out;\n          })(),\n        }))()",
+   "(async () => ({\n          hasBridge: typeof window.petBridge !== 'undefined',\n          hasSetInteractive: typeof window.petBridge?.setInteractive === 'function',\n          viewport: window.innerWidth + 'x' + window.innerHeight,\n          dpr: window.devicePixelRatio,\n          debug: window.__dshPetDebug || null,\n          sprites: document.querySelectorAll('.pet-sprite').length,\n          errorVisible: document.getElementById('pet-error').classList.contains('visible'),\n          errorText: document.getElementById('pet-error').textContent,\n          firstBubble: (document.querySelector('.pet-bubble.is-on') || { textContent: '' }).textContent.slice(0, 120),\n          hitCursor: (function () {\n            var hit = document.querySelector('.pet-hit');\n            return hit ? getComputedStyle(hit).cursor : '';\n          })(),\n          dragTransform: (function () {\n            var hit = document.querySelector('.pet-hit');\n            var stage = document.querySelector('.pet-stage');\n            if (!hit || !stage) return 'no-sprite';\n            var out = { idle: stage.style.transform };\n            hit.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, clientX: 120, clientY: 120, screenX: 120, screenY: 120, pointerId: 91 }));\n            out.duringClick = stage.style.transform;\n            hit.dispatchEvent(new PointerEvent('pointerup', { bubbles: true, clientX: 120, clientY: 120, screenX: 120, screenY: 120, pointerId: 91 }));\n            out.afterClick = stage.style.transform;\n            hit.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, clientX: 200, clientY: 200, screenX: 200, screenY: 200, pointerId: 92 }));\n            hit.dispatchEvent(new PointerEvent('pointermove', { bubbles: true, clientX: 280, clientY: 240, screenX: 280, screenY: 240, pointerId: 92 }));\n            out.duringDrag = stage.style.transform;\n            window.dispatchEvent(new PointerEvent('pointerup', { bubbles: true, clientX: 280, clientY: 240, screenX: 280, screenY: 240, pointerId: 92 }));\n            out.afterDrag = stage.style.transform;\n            return out;\n          })(),\n          releaseKeptPosition: await (async function () {\n            // Независимый инвариант: сначала перетаскиваем питомца в фиксированную безопасную точку рабочей области (600,300); после отпускания окно должно остаться на месте.\n            // Физика броска (пружина следует за рукой + швырок): после длинного прыжка указателя пружине нужно ~0.3s на сходимость,\n            // пауза перед отпусканием дольше RELEASE_STALE_MS(150ms) считается «мягким опусканием» (оценка скорости null, без броска) —\n            // поэтому сначала ждём, пока пружина встанет, выдерживаем паузу и только потом отпускаем; проверяем только «сдвинулось ли в момент отпускания».\n            var d = window.__dshPetDebug;\n            var hit = document.querySelector('.pet-hit');\n            if (!d || !d.dragPos || !hit) return null;\n            var P = { x: d.dragPos.x, y: d.dragPos.y };\n            var T = { x: 600, y: 300 }; // левый верхний угол целевого окна (в рабочей области 1708×1020, подальше от краёв)\n            var upX = 1000 + (T.x - P.x);\n            var upY = 600 + (T.y - P.y);\n            var sleep = function (ms) {\n              return new Promise(function (r) {\n                setTimeout(r, ms);\n              });\n            };\n            hit.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, clientX: 1000, clientY: 600, screenX: 1000, screenY: 600, pointerId: 93 }));\n            hit.dispatchEvent(new PointerEvent('pointermove', { bubbles: true, clientX: upX, clientY: upY, screenX: upX, screenY: upY, pointerId: 93 }));\n            await sleep(400); // пружина догоняет и сходится\n            var during = { x: d.dragPos.x, y: d.dragPos.y };\n            await sleep(200); // траектория устарела → оценка скорости null → мягкое опускание (без броска)\n            window.dispatchEvent(new PointerEvent('pointerup', { bubbles: true, clientX: upX, clientY: upY, screenX: upX, screenY: upY, pointerId: 93 }));\n            await sleep(80); // обработка отпускания завершена\n            var released = d.lastDragRelease ? { x: d.lastDragRelease.x, y: d.lastDragRelease.y } : null;\n            return {\n              during: during,\n              released: released,\n              kept: !!(released && Math.abs(released.x - during.x) <= 1 && Math.abs(released.y - during.y) <= 1),\n            };\n          })(),\n          interactiveFlip: (function () {\n            // Проверка попадания при click-through: курсор в зоне попадания → интерактивно; вывели → сквозной клик; во время перетаскивания (pointer захвачен) → принудительно интерактивно.\n            // hitRect — координаты sprite, mousemove — координаты окна; в тестовые события нужно добавлять смещение тела в окне winOffset.\n            var d = window.__dshPetDebug;\n            var hit = document.querySelector('.pet-hit');\n            if (!d || !d.hitRect || !d.winOffset || !hit) return null;\n            var r = d.hitRect;\n            var m = d.winOffset;\n            var xIn = m.x + r.x + r.w / 2;\n            var yIn = m.y + r.y + r.h / 2;\n            var xOut = Math.max(0, m.x + r.x - 20);\n            var yOut = Math.max(0, m.y + r.y - 20);\n            var out = {};\n            window.dispatchEvent(new MouseEvent('mousemove', { clientX: xIn, clientY: yIn, screenX: xIn, screenY: yIn }));\n            out.inside = d.interactive === true;\n            window.dispatchEvent(new MouseEvent('mousemove', { clientX: xOut, clientY: yOut, screenX: xOut, screenY: yOut }));\n            out.outside = d.interactive === false;\n            hit.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, clientX: xIn, clientY: yIn, screenX: xIn, screenY: yIn, pointerId: 94 }));\n            window.dispatchEvent(new MouseEvent('mousemove', { clientX: xOut, clientY: yOut, screenX: xOut, screenY: yOut }));\n            out.duringDragForced = d.interactive === true;\n            window.dispatchEvent(new PointerEvent('pointerup', { bubbles: true, clientX: xOut, clientY: yOut, screenX: xOut, screenY: yOut, pointerId: 94 }));\n            return out;\n          })(),\n          videoSrcA: (document.querySelectorAll('.pet-sprite video')[0] || { src: '' }).src,\n          videoSrcB: (document.querySelectorAll('.pet-sprite video')[1] || { src: '' }).src,\n          // Самопроверка контекстного меню: отправляем contextmenu в зону попадания → проверяем монтирование меню/текст корня/подпанели/ошибки выполнения\n          menuSmoke: await (async function () {\n            // выше тесты drag/release/interactive только что таскали питомца: justDragged в течение 100ms блокирует правый клик,\n            // реальный пользователь не жмёт правую кнопку сразу после перетаскивания — ждём 250ms, чтобы снять этот эффект тайминга\n            await new Promise(function (resolve) {\n              setTimeout(resolve, 250);\n            });\n            var hit = document.querySelector('.pet-hit');\n            var d = window.__dshPetDebug;\n            if (!hit || !d) return null;\n            var errsBefore = (d.errors || []).length;\n            try {\n              hit.dispatchEvent(\n                new MouseEvent('contextmenu', { bubbles: true, cancelable: true, button: 2, clientX: 400, clientY: 260, screenX: 400, screenY: 260 }),\n              );\n            } catch (err) {\n              return { threw: String(err), menuMounted: false };\n            }\n            var menu = document.querySelector('.dsh-pet-menu');\n            var out = {\n              threw: null,\n              menuMounted: !!menu,\n              menuOpen: d.menuOpen === true,\n              rootText: menu ? menu.textContent.slice(0, 60) : '',\n              errsNew: (d.errors || []).length - errsBefore,\n            };\n            if (menu) {\n              var branch = menu.querySelector('.dsh-pet-menu-branch');\n              if (branch) {\n                branch.dispatchEvent(new MouseEvent('mouseenter', { bubbles: false, relatedTarget: menu }));\n                var panels = Array.prototype.slice.call(\n                  menu.querySelectorAll('.dsh-pet-menu-column'),\n                );\n                var visible = function () {\n                  return panels.filter(function (p) {\n                    return p.style.display !== 'none';\n                  });\n                };\n                out.panelCount = panels.length;\n                out.lvl2AfterHoverRoot = visible().length;\n                // Второй уровень: наводим на первый раздел в «Действиях» → открываем панель третьего уровня (конкретные анимации)\n                var panel1 = visible().filter(function (p) {\n                  return p !== panels[0];\n                })[0];\n                if (panel1) {\n                  var cat = panel1.querySelector('.dsh-pet-menu-branch');\n                  if (cat) {\n                    cat.dispatchEvent(new MouseEvent('mouseenter', { bubbles: false, relatedTarget: panel1 }));\n                    await new Promise(function (resolve) {\n                      setTimeout(resolve, 50);\n                    });\n                    out.lvl3AfterHoverCat = visible().length;\n                    // Повторяем путь пользователя: мышь идёт от раздела к панели третьего уровня (сначала уходит из раздела в зазор 4px,\n                    // затем входит в панель третьего уровня) — mouseleave в зазоре ставит таймер закрытия на 160ms\n                    cat.dispatchEvent(\n                      new MouseEvent('mouseleave', { bubbles: false, relatedTarget: document.body }),\n                    );\n                    await new Promise(function (resolve) {\n                      setTimeout(resolve, 60);\n                    });\n                    var panel2 = visible()[visible().length - 1];\n                    if (panel2) {\n                      panel2.dispatchEvent(new MouseEvent('mouseenter', { bubbles: false }));\n                    }\n                    await new Promise(function (resolve) {\n                      setTimeout(resolve, 220);\n                    });\n                    out.lvl3SurvivedAfterReenter = visible().length;\n                    // Крайний случай: задержка в зазоре дольше задержки закрытия (мышь медлит)\n                    cat.dispatchEvent(\n                      new MouseEvent('mouseleave', { bubbles: false, relatedTarget: document.body }),\n                    );\n                    await new Promise(function (resolve) {\n                      setTimeout(resolve, 260);\n                    });\n                    out.lvl3AfterGapHover = visible().length;\n                  }\n                }\n              }\n            }\n            return out;\n          })(),\n        }))()"
+  ],
+  [
+   "退出",
+   "Выход"
+  ],
+  [
+   "dsh-pet 桌面宠物",
+   "dsh-pet — настольный питомец"
+  ],
+  [
+   "dsh-pet 配置错误：",
+   "Ошибка конфигурации dsh-pet: "
+  ],
+  [
+   " 超出桌面宠物列表（共 ",
+   " — вне списка настольных питомцев (всего "
+  ],
+  [
+   " 只），本窗口不创建宠物",
+   "), в этом окне питомец не создаётся"
+  ],
+  [
+   "配置加载失败：",
+   "Не удалось загрузить конфигурацию: "
+  ],
+  [
+   "Cmd+左键",
+   "Cmd+ЛКМ"
+  ],
+  [
+   "Ctrl+左键",
+   "Ctrl+ЛКМ"
+  ],
+  [
+   "宠物缺少 animations 段：",
+   "У питомца нет секции animations: "
+  ],
+  [
+   "打开软件",
+   "Открыть приложение"
+  ],
+  [
+   "打开 AI 设置",
+   "Открыть настройки AI"
+  ],
+  [
+   "打开网站",
+   "Открыть сайт"
+  ],
+  [
+   "重载配置",
+   "Перезагрузить конфиг"
+  ],
+  [
+   "没有取到屏幕画面",
+   "Не удалось получить изображение экрана"
+  ],
+  [
+   "10s 超时",
+   "Тайм-аут 10s"
+  ],
+  [
+   " 占用锁生效：冻结（随机链停 + 当前动画暂停 + 任务状态气泡收起）",
+   " блокировка занятости активна: заморозка (случайная цепочка остановлена + текущая анимация на паузе + пузырь статуса задачи свёрнут)"
+  ],
+  [
+   " 占用锁解除：恢复",
+   " блокировка занятости снята: восстановление"
+  ],
+  [
+   " 入睡被打断：不播起来",
+   " засыпание прервано: вставание не проигрываем"
+  ],
+  [
+   " 醒来：播 ",
+   " пробуждение: проигрываю "
+  ],
+  [
+   " 一遍",
+   " один раз"
+  ],
+  [
+   " 进睡：",
+   " засыпание: "
+  ],
+  [
+   "叫醒",
+   "разбудить"
+  ],
+  [
+   "进睡",
+   "усыпить"
+  ],
+  [
+   "请求未成功 pet=",
+   ": запрос не выполнен pet="
+  ],
+  [
+   " 恢复工作状态动画: ",
+   " восстановление анимации рабочего статуса: "
+  ],
+  [
+   "[dsh-pet] 记忆结构异常（messages 不是数组）pet=${petId}，按空历史处理：${memoryPath}",
+   "[dsh-pet] Некорректная структура памяти (messages не массив) pet=${petId}, продолжаю с пустой историей: ${memoryPath}"
+  ],
+  [
+   "[dsh-pet desktop helper] bridge 协议行非法，已忽略",
+   "[dsh-pet desktop helper] Некорректная строка протокола bridge, пропущена"
+  ],
+  [
+   "[dsh-pet] 待办文件读取失败，按空清单继续：${messageOf(error)}",
+   "[dsh-pet] Не удалось прочитать файл задач, продолжаю с пустым списком: ${messageOf(error)}"
+  ],
+  [
+   "[dsh-pet] 待办文件解析失败，按空清单继续：${messageOf(error)}",
+   "[dsh-pet] Не удалось разобрать файл задач, продолжаю с пустым списком: ${messageOf(error)}"
+  ],
+  [
+   "[dsh-pet] 托盘退出失败：${e instanceof Error ? e.message : String(e)}",
+   "[dsh-pet] Не удалось выйти из трея: ${e instanceof Error ? e.message : String(e)}"
+  ],
+  [
+   "[dsh-pet] 环境查询 pet=${petId}${fresh ? \"（强制刷新）\" : \"\"}",
+   "[dsh-pet] Запрос окружения pet=${petId}${fresh ? \" (принудительное обновление)\" : \"\"}"
+  ],
+  [
+   "[dsh-pet] 待办读写失败：${error instanceof Error ? error.message : String(error)}",
+   "[dsh-pet] Не удалось прочитать или записать задачи: ${error instanceof Error ? error.message : String(error)}"
+  ],
+  [
+   "[消息]（留空 = 碎碎念）",
+   "[Сообщение] (пусто = болтовня)"
+  ],
+  [
+   "[dsh-pet] 碎碎念异常：",
+   "[dsh-pet] Сбой болтовни: "
+  ],
+  [
+   "[dsh-pet] 对话失败 reason=",
+   "[dsh-pet] Сбой чата reason="
+  ],
+  [
+   "[dsh-pet] 对话异常：",
+   "[dsh-pet] Сбой чата: "
+  ],
+  [
+   "[宠物 id 或名字]（留空查看当前）",
+   "[id или имя питомца] (пусто — показать текущего)"
+  ],
+  [
+   "[dsh-pet] 余额周期跳过：没有醒着且启用余额的宠物",
+   "[dsh-pet] Периодическое обновление баланса пропущено: нет бодрствующих питомцев с включённым балансом"
+  ],
+  [
+   "[dsh-pet] 余额周期读配置失败，周期刷新已停止（重启 DSH 后恢复）：",
+   "[dsh-pet] Не удалось прочитать конфиг периодического баланса, обновление по расписанию остановлено (восстановится после перезапуска DSH): "
+  ],
+  [
+   "[dsh-pet] 碎碎念到点 pet=${petId}（周期 ${sec}s），入队待发",
+   "[dsh-pet] Болтовня по расписанию pet=${petId} (интервал ${sec}s), в очереди на отправку"
+  ],
+  [
+   "[dsh-pet] 碎碎念调度：检查 ${checked} 只 → 到点 ${due}、未到点 ${notDue}、跳过 ${skipped.length}",
+   "[dsh-pet] Планировщик болтовни: проверено ${checked} → пора ${due}, ещё не пора ${notDue}, пропущено ${skipped.length}"
+  ],
+  [
+   "[dsh-pet] 碎碎念调度读配置失败，自动碎碎念已停止（重启 DSH 后恢复）：",
+   "[dsh-pet] Не удалось прочитать конфиг планировщика болтовни, автоболтовня остановлена (восстановится после перезапуска DSH): "
+  ],
+  [
+   "[dsh-pet] 梦话调度读配置失败，说梦话已停止（重启 DSH 后恢复）：",
+   "[dsh-pet] Не удалось прочитать конфиг планировщика болтовни во сне, болтовня во сне остановлена (восстановится после перезапуска DSH): "
+  ],
+  [
+   "[dsh-pet] 桌面判定：pets=${pets.length}，桌面可见=${desktopPets.length}（${desktopPets.map((pet) => String(pet.id)).join(\",\") || \"无\"}）→ hasDesktopPet=${desktopPets.length > 0} tray=${trayOn}",
+   "[dsh-pet] Проверка рабочего стола: pets=${pets.length}, видно на столе=${desktopPets.length} (${desktopPets.map((pet) => String(pet.id)).join(\",\") || \"нет\"}) → hasDesktopPet=${desktopPets.length > 0} tray=${trayOn}"
+  ],
+  [
+   "[dsh-pet] 宠物配置非法，桌面模式已跳过：${e instanceof Error ? e.message : String(e)}",
+   "[dsh-pet] Некорректный конфиг питомца, настольный режим пропущен: ${e instanceof Error ? e.message : String(e)}"
+  ],
+  [
+   "[dsh-pet] webServer 端口尚未就绪（port=${String(port)}），每 500ms 重试拉起桌面 Helper",
+   "[dsh-pet] Порт webServer ещё не готов (port=${String(port)}), каждые 500ms повторяю запуск настольного Helper"
+  ],
+  [
+   "[dsh-pet] 已等待 webServer 端口 ${portWaitAttempts * 500 / 1e3}s 仍未就绪（port=${String(port)}），桌面 Helper 尚未拉起",
+   "[dsh-pet] Уже ждём порт webServer ${portWaitAttempts * 500 / 1e3}s, он всё ещё не готов (port=${String(port)}), настольный Helper не запущен"
+  ],
+  [
+   "[dsh-pet] 无桌面宠物（display 均为 web/none）且无需保留托盘（tray=${getTrayOn()}），已跳过桌面 Helper 启动",
+   "[dsh-pet] Нет настольных питомцев (display у всех web/none) и трей не нужно держать (tray=${getTrayOn()}), запуск настольного Helper пропущен"
+  ],
+  [
+   "[dsh-pet] 未检测到图形显示环境（DISPLAY/WAYLAND_DISPLAY 均为空），已跳过桌面宠物。浏览器内宠物不受影响；如需在服务器上启用桌面模式，请配置 Xvfb 后设置 DSH_PET_DESKTOP_FORCE=1。",
+   "[dsh-pet] Графическое окружение не обнаружено (DISPLAY/WAYLAND_DISPLAY пусты), настольный питомец пропущен. Питомец в браузере не затронут; чтобы включить настольный режим на сервере, настройте Xvfb и задайте DSH_PET_DESKTOP_FORCE=1."
+  ],
+  [
+   "[dsh-pet] 未找到 Electron 可执行文件：DSH_HOME=${dshHomeDir()}，查找路径=${defaultElectronExe()}，DSH_PET_ELECTRON_PATH=${process.env.DSH_PET_ELECTRON_PATH ?? \"(未设置)\"}",
+   "[dsh-pet] Исполняемый файл Electron не найден: DSH_HOME=${dshHomeDir()}, путь поиска=${defaultElectronExe()}, DSH_PET_ELECTRON_PATH=${process.env.DSH_PET_ELECTRON_PATH ?? \"(не задан)\"}"
+  ],
+  [
+   "[dsh-pet] 开始下载 Electron 到 ${defaultElectronExe()} ...",
+   "[dsh-pet] Начинаю скачивать Electron в ${defaultElectronExe()} ..."
+  ],
+  [
+   "[dsh-pet] 重启桌面 Helper 失败：${e instanceof Error ? e.message : String(e)}",
+   "[dsh-pet] Не удалось перезапустить настольный Helper: ${e instanceof Error ? e.message : String(e)}"
+  ],
+  [
+   "[dsh-pet] 余额刷新开始（${manual ? \"手动\" : \"周期\"}${petId === void 0 ? \"\" : \" pet=\" + petId}）",
+   "[dsh-pet] Начинаю обновление баланса (${manual ? \"ручное\" : \"периодическое\"}${petId === void 0 ? \"\" : \" pet=\" + petId})"
+  ],
+  [
+   "[dsh-pet] 余额刷新成功 provider=${result.provider}（${result.shape}）",
+   "[dsh-pet] Баланс обновлён provider=${result.provider} (${result.shape})"
+  ],
+  [
+   "[dsh-pet] 余额刷新失败 provider=${result.provider} reason=${result.reason}",
+   "[dsh-pet] Не удалось обновить баланс provider=${result.provider} reason=${result.reason}"
+  ],
+  [
+   "[dsh-pet] 余额刷新异常：",
+   "[dsh-pet] Сбой обновления баланса: "
+  ],
+  [
+   "\\n\\n[动作] В конце ответа можно показать пользователю действие — выбери из списка ниже самое уместное для текущего момента:\\n",
+   "\\n\\n[动作] В конце ответа можно показать пользователю действие — выбери из списка ниже самое уместное для текущего момента:\\n"
+  ],
+  [
+   "\\nЕсли выбрал — в самом конце ответа с новой строки напиши [动作:название] (название скопируй как есть); если ничего не подходит, эту пометку вообще не пиши.",
+   "\\nЕсли выбрал — в самом конце ответа с новой строки напиши [动作:название] (название скопируй как есть); если ничего не подходит, эту пометку вообще не пиши."
+  ],
+  [
+   "[dsh-pet] 清理已删宠物的历史 pets=${pets}，messages=${messages}",
+   "[dsh-pet] Очистка истории удалённых питомцев pets=${pets}, messages=${messages}"
+  ],
+  [
+   "[dsh-pet] 记忆召回失败 id=",
+   "[dsh-pet] Не удалось получить воспоминания id="
+  ],
+  [
+   "[dsh-pet] 记忆接收失败 id=",
+   "[dsh-pet] Не удалось принять воспоминания id="
+  ],
+  [
+   "[dsh-pet] 碎碎念生成失败 pet=",
+   "[dsh-pet] Не удалось сгенерировать болтовню pet="
+  ],
+  [
+   "[dsh-pet] 碎碎念生成成功 pet=${petId}，${result.text.length} 字",
+   "[dsh-pet] Болтовня сгенерирована pet=${petId}, ${result.text.length} симв."
+  ],
+  [
+   "[dsh-pet] 梦话生成失败 pet=",
+   "[dsh-pet] Не удалось сгенерировать болтовню во сне pet="
+  ],
+  [
+   "[dsh-pet] 梦话生成成功 pet=${petId}，${result.text.length} 字",
+   "[dsh-pet] Болтовня во сне сгенерирована pet=${petId}, ${result.text.length} симв."
+  ],
+  [
+   "[dsh-pet] 记忆结构异常（messages 不是数组）pet=${petId}，按新会话处理：${memoryPath}",
+   "[dsh-pet] Некорректная структура памяти (messages не массив) pet=${petId}, начинаю новый чат: ${memoryPath}"
+  ],
+  [
+   "[dsh-pet] 对话附带图片 pet=${petId}，${image.width}x${image.height}，${image.bytes} 字节（模型不支持读图时内核会以占位文本代替）",
+   "[dsh-pet] Чат с картинкой pet=${petId}, ${image.width}x${image.height}, ${image.bytes} байт (если модель не умеет читать картинки, ядро подставит текст-заглушку)"
+  ],
+  [
+   "[dsh-pet] 删除对话记忆 pet=${petId}，removed=${removed}",
+   "[dsh-pet] Удаление памяти чата pet=${petId}, removed=${removed}"
+  ],
+  [
+   "[dsh-pet] 待办提醒 todo=${due.todo.id} pet=${speaker} 剩余=${remainingSec}s",
+   "[dsh-pet] Напоминание о задаче todo=${due.todo.id} pet=${speaker}, осталось ${remainingSec}s"
+  ],
+  [
+   "[dsh-pet] 待办提醒失败：",
+   "[dsh-pet] Не удалось напомнить о задаче: "
+  ],
+  [
+   "[dsh-pet] 【弹窗】",
+   "[dsh-pet] [Всплывающее окно]"
+  ],
+  [
+   "[dsh-pet] 快捷键服务不可用，「",
+   "[dsh-pet] Сервис горячих клавиш недоступен, «"
+  ],
+  [
+   "[dsh-pet] 快捷键注册失败：",
+   "[dsh-pet] Не удалось зарегистрировать горячую клавишу: "
+  ],
+  [
+   "[dsh-pet] 显示位置切换失败 ",
+   "[dsh-pet] Не удалось переключить место показа "
+  ],
+  [
+   "[dsh-pet] 第三方菜单点击上报失败 ",
+   "[dsh-pet] Не удалось отправить клик по меню третьей стороны "
+  ],
+  [
+   "[dsh-pet] 菜单",
+   "[dsh-pet] Меню: "
+  ],
+  [
+   "[dsh-pet] 菜单查看余额 pet=",
+   "[dsh-pet] Меню: посмотреть баланс pet="
+  ],
+  [
+   "[dsh-pet] 菜单查询天气 pet=",
+   "[dsh-pet] Меню: узнать погоду pet="
+  ],
+  [
+   "[dsh-pet] 菜单触发碎碎念 pet=",
+   "[dsh-pet] меню запустило болтовню pet="
+  ],
+  [
+   "[dsh-pet] 菜单切换显示位置 pet=",
+   "[dsh-pet] меню переключило позицию показа pet="
+  ],
+  [
+   "[dsh-pet] 播放回执未送达 pet=",
+   "[dsh-pet] подтверждение воспроизведения не доставлено pet="
+  ],
+  [
+   "[dsh-pet] 配置缺少 animations.events.whisper，无法播放碎碎念动画",
+   "[dsh-pet] в конфиге нет animations.events.whisper, анимация болтовни недоступна"
+  ],
+  [
+   "[dsh-pet] 素材加载失败 pet=",
+   "[dsh-pet] не удалось загрузить ресурсы pet="
+  ],
+  [
+   "[dsh-pet] 对话已发送 pet=",
+   "[dsh-pet] сообщение в чат отправлено pet="
+  ],
+  [
+   "[dsh-pet] 配置缺少 animations.events.balance，无法播放余额事件动画",
+   "[dsh-pet] в конфиге нет animations.events.balance, анимация события баланса недоступна"
+  ],
+  [
+   "[dsh-pet] balance 档位索引越界：p=",
+   "[dsh-pet] индекс уровня balance вне диапазона: p="
+  ],
+  [
+   "[dsh-pet] 配置缺少 animations.events.workStatus，无法播放工作状态动画",
+   "[dsh-pet] в конфиге нет animations.events.workStatus, анимация рабочего статуса недоступна"
+  ],
+  [
+   "[dsh-pet] work-status 档位索引越界：state=",
+   "[dsh-pet] индекс уровня work-status вне диапазона: state="
+  ],
+  [
+   "[dsh-pet] 状态订阅回调出错（已忽略，不影响轮询）：",
+   "[dsh-pet] ошибка в колбэке подписки на статус (игнорируется, на опрос не влияет):"
+  ],
+  [
+   "[dsh-pet] 余额查询失败 reason=",
+   "[dsh-pet] не удалось запросить баланс reason="
+  ],
+  [
+   "[dsh-pet] 配置加载失败",
+   "[dsh-pet] не удалось загрузить конфиг"
+  ],
+  [
+   "[dsh-pet] 配置重载失败，保留当前渲染列表",
+   "[dsh-pet] не удалось перезагрузить конфиг, оставляю текущий список отрисовки"
+  ],
+  [
+   "[dsh-pet] 吃白饭启动失败 ",
+   "[dsh-pet] не удалось запустить «Поесть риса» "
+  ],
+  [
+   "[dsh-pet] 吃白饭异常",
+   "[dsh-pet] сбой в режиме «Поесть риса»"
+  ],
+  [
+   "[dsh-pet] 吃白饭注册菜单失败 ",
+   "[dsh-pet] не удалось зарегистрировать меню «Поесть риса» "
+  ],
+  [
+   "[dsh-pet] 命令图标不可用：commandUi.candidates 缺失（命令本身仍可用，只是没有图标）",
+   "[dsh-pet] иконка команды недоступна: нет commandUi.candidates (сама команда работает, просто без иконки)"
+  ],
+  [
+   "[dsh-pet] 命令图标补丁异常，本次退回原始菜单行：",
+   "[dsh-pet] ошибка патча иконок команд, в этот раз использую исходную строку меню:"
+  ],
+  [
+   "[dsh-pet] 设置页导航图标不可用：缺少 document / body / MutationObserver（齿轮照旧）",
+   "[dsh-pet] иконка навигации на странице настроек недоступна: нет document / body / MutationObserver (шестерёнка как раньше)"
+  ],
+  [
+   "[dsh-pet] 设置页导航图标不可用：",
+   "[dsh-pet] иконка навигации на странице настроек недоступна:"
+  ],
+  [
+   "[dsh-pet] 设置页导航图标补丁异常，本次跳过（齿轮照旧）：",
+   "[dsh-pet] ошибка патча иконки навигации на странице настроек, в этот раз пропускаю (шестерёнка как раньше):"
+  ],
+  [
+   "[dsh-pet] 右侧栏不可用：没有 sidebarRightTabs 服务，桌宠对话标签未注册",
+   "[dsh-pet] правая панель недоступна: нет сервиса sidebarRightTabs, вкладка чата питомца не зарегистрирована"
+  ],
+  [
+   "[dsh-pet] 图标模块不可用：",
+   "[dsh-pet] модуль иконок недоступен:"
+  ],
+  [
+   "[dsh-pet] 图标渲染器不可用（react-dom 缺失）：",
+   "[dsh-pet] рендерер иконок недоступен (нет react-dom):"
+  ],
+  [
+   "[dsh-pet] 命令选择框不可用：commandUi 服务缺失（/pet 仍可手输 id 或名字）",
+   "[dsh-pet] окно выбора команды недоступно: нет сервиса commandUi (/pet по-прежнему можно ввести id или имя вручную)"
+  ],
+  [
+   "[dsh-pet] 命令图标不可用（命令本身仍可用，只是没有图标）",
+   "[dsh-pet] иконка команды недоступна (сама команда работает, просто без иконки)"
+  ],
+  [
+   "[dsh-pet] 设置页导航图标不可用（那一行仍是齿轮）",
+   "[dsh-pet] иконка навигации на странице настроек недоступна (в той строке остаётся шестерёнка)"
+  ],
+  [
+   "[dsh-pet] 右侧栏对话面板注册失败（已忽略，不影响启动）：",
+   "[dsh-pet] не удалось зарегистрировать панель чата в правой панели (игнорируется, на запуск не влияет):"
+  ],
+  [
+   "[dsh-pet] 跳会话：宿主未接受 pet=",
+   "[dsh-pet] переход к сессии: хост не принял pet="
+  ],
+  [
+   "[dsh-pet helper] 启动失败：本进程被以「纯 Node 模式」拉起（ELECTRON_RUN_AS_NODE=",
+   "[dsh-pet helper] не удалось запустить: процесс запущен в «режиме чистого Node» (ELECTRON_RUN_AS_NODE="
+  ],
+  [
+   "[dsh-pet-desktop-helper] userData 不可写，回退到",
+   "[dsh-pet-desktop-helper] userData недоступен для записи, откат на"
+  ],
+  [
+   "[dsh-pet-desktop-helper] userData 回退失败:",
+   "[dsh-pet-desktop-helper] не удалось откатить userData:"
+  ],
+  [
+   "[dsh-pet] 实况上报未送达 pet=",
+   "[dsh-pet] отчёт о текущем состоянии не доставлен pet="
+  ],
+  [
+   "[dsh-pet-desktop-helper] dpi 探测失败，按不补偿继续:",
+   "[dsh-pet-desktop-helper] не удалось определить dpi, продолжаю без компенсации:"
+  ],
+  [
+   "[dsh-pet] 用户接管上报未送达 pet=",
+   "[dsh-pet] отчёт о перехвате управления пользователем не доставлен pet="
+  ],
+  [
+   "[dsh-pet] 菜单查看余额：刷新动作未成功",
+   "[dsh-pet] баланс из меню: не удалось выполнить обновление"
+  ],
+  [
+   "[dsh-pet] 菜单查看余额异常",
+   "[dsh-pet] ошибка при просмотре баланса из меню"
+  ],
+  [
+   "[dsh-pet] 菜单查询天气：刷新动作未成功 pet=",
+   "[dsh-pet] погода из меню: не удалось выполнить обновление pet="
+  ],
+  [
+   "[dsh-pet] 菜单查询天气异常",
+   "[dsh-pet] ошибка при запросе погоды из меню"
+  ],
+  [
+   "[dsh-pet] 菜单碎碎念：生成动作未成功 pet=",
+   "[dsh-pet] болтовня из меню: не удалось выполнить генерацию pet="
+  ],
+  [
+   "[dsh-pet] 菜单碎碎念异常",
+   "[dsh-pet] ошибка болтовни из меню"
+  ],
+  [
+   "[dsh-pet] 重载配置请求失败（宿主不可达？）",
+   "[dsh-pet] не удалось перезагрузить конфиг (хост недоступен?)"
+  ],
+  [
+   "[dsh-pet] 显示位置请求失败（宿主不可达？）",
+   "[dsh-pet] не удалось запросить позицию показа (хост недоступен?)"
+  ],
+  [
+   "内置记忆",
+   "Встроенная память"
+  ],
+  [
+   "记忆 provider 定义必须是对象",
+   "Определение провайдера памяти должно быть объектом"
+  ],
+  [
+   "不能占用内置实现标识: ${NATIVE_MEMORY_ID}",
+   "Нельзя занимать идентификатор встроенной реализации: ${NATIVE_MEMORY_ID}"
+  ],
+  [
+   "provider ${provider.id} 的 recall / capture / generate 至少要有一个是函数",
+   "У провайдера ${provider.id} хотя бы один из recall / capture / generate должен быть функцией"
+  ],
+  [
+   "记忆 provider id 已被注册: ${def.id}",
+   "id провайдера памяти уже зарегистрирован: ${def.id}"
+  ],
+  [
+   "消息过长（限 ${CHAT_MESSAGE_LIMIT} 字）",
+   "Сообщение слишком длинное (лимит ${CHAT_MESSAGE_LIMIT} симв.)"
+  ],
+  [
+   "[dsh-pet] 唤起桌面窗口失败（${spec.command}）：${err.message}",
+   "[dsh-pet] не удалось открыть окно рабочего стола (${spec.command}): ${err.message}"
+  ],
+  [
+   "[dsh-pet] 唤起桌面窗口：ok（${outcome.command}）",
+   "[dsh-pet] окно рабочего стола открыто: ok (${outcome.command})"
+  ],
+  [
+   "visible 必须是布尔",
+   "visible должен быть булевым"
+  ],
+  [
+   "[dsh-pet] 页面可见性心跳：",
+   "[dsh-pet] пульс видимости страницы: "
+  ],
+  [
+   "可见",
+   "видима"
+  ],
+  [
+   "不可见",
+   "невидима"
+  ],
+  [
+   "[dsh-pet] 页面可见性 → ",
+   "[dsh-pet] видимость страницы → "
+  ],
+  [
+   "（网页端上报）",
+   " (сообщено веб-страницей)"
+  ],
+  [
+   "[dsh-pet] 页面可见性已过期（${PAGE_VISIBLE_TTL_MS / 1e3}s 无上报），自动碎碎念与梦话暂停",
+   "[dsh-pet] видимость страницы устарела (${PAGE_VISIBLE_TTL_MS / 1e3}s без отчётов), автоболтовня и сны приостановлены"
+  ],
+  [
+   ": 页面不可见",
+   ": страница невидима"
+  ],
+  [
+   "[dsh-pet] 记忆召回返回非法请求体 id=",
+   "[dsh-pet] память вернула некорректное тело запроса id="
+  ],
+  [
+   "[dsh-pet] 记忆结构异常（messages 不是数组）pet=${args.petId}，按新会话处理：${memoryPath}",
+   "[dsh-pet] некорректная структура памяти (messages не массив) pet=${args.petId}, обрабатываю как новый сеанс: ${memoryPath}"
+  ],
+  [
+   "生成超时（${CHAT_TIMEOUT_MS}ms）",
+   "Таймаут генерации (${CHAT_TIMEOUT_MS}ms)"
+  ],
+  [
+   "[dsh-pet] 生成实现返回非法结果 id=",
+   "[dsh-pet] реализация генерации вернула некорректный результат id="
+  ],
+  [
+   "生成实现返回了非法结果",
+   "Реализация генерации вернула некорректный результат"
+  ],
+  [
+   "[dsh-pet] 生成实现失败 id=",
+   "[dsh-pet] сбой реализации генерации id="
+  ],
+  [
+   "[dsh-pet] 记忆 provider 未注册：",
+   "[dsh-pet] провайдер памяти не зарегистрирован: "
+  ],
+  [
+   "，本轮用 ",
+   ", в этом раунде используется "
+  ],
+  [
+   "[dsh-pet] 生成期间历史被删除，跳过写回与接收 pet=",
+   "[dsh-pet] история удалена во время генерации, пропускаю запись и приём pet="
+  ],
+  [
+   "桌面宠物 ",
+   "Настольный питомец "
+  ],
+  [
+   " 的对话记忆，由插件自动创建。",
+   ": память чата, создаётся плагином автоматически."
+  ],
+  [
+   "以下是从长期记忆里检索到的相关信息，供你参考；与用户这次说的话冲突时，以用户为准：",
+   "Ниже — сведения, найденные в долговременной памяти, для справки; если они противоречат словам пользователя, верь пользователю:"
+  ],
+  [
+   "[主题记忆]",
+   "[Тематическая память]"
+  ],
+  [
+   "[原子记忆]",
+   "[Атомарная память]"
+  ],
+  [
+   "用户：",
+   "Пользователь: "
+  ],
+  [
+   "\\n宠物：",
+   "\\nПитомец: "
+  ],
+  [
+   "失败",
+   "ошибка"
+  ],
+  [
+   " 条",
+   " шт."
+  ],
+  [
+   "dsh-pet: PowerContext 记忆召回无命中 pet=",
+   "dsh-pet: PowerContext: память ничего не нашла pet="
+  ],
+  [
+   "（主题 ",
+   " (темы "
+  ],
+  [
+   "，原子 ",
+   ", атомы "
+  ],
+  [
+   "把用户这句话改写成一条用于检索长期记忆的查询：结合最近几轮对话还原「它」「那个」「继续」这类指代，保留检索需要的名词与限定词，去掉寒暄、语气词与称呼，不要解释、不要引号、不要换行。只输出这条查询本身。",
+   "Перепиши эту фразу пользователя в запрос для поиска по долговременной памяти: восстанови по последним репликам, что значат «оно», «то», «продолжай», сохрани нужные для поиска существительные и уточнения, убери приветствия, частицы и обращения, не объясняй, не ставь кавычек, не переноси строк. Выведи только сам запрос."
+  ],
+  [
+   "打开软件 / 网站",
+   "Открыть приложение / сайт"
+  ],
+  [
+   "睡觉 / 起来",
+   "Спать / встать"
+  ],
+  [
+   "回合已完成",
+   "Ход завершён"
+  ],
+  [
+   "生成失败：${message}",
+   "Ошибка генерации: ${message}"
+  ],
+  [
+   "需要批准：${detail}",
+   "Нужно подтверждение: ${detail}"
+  ],
+  [
+   "需要你批准",
+   "Нужно твоё подтверждение"
+  ],
+  [
+   "待回答：${plain}",
+   "Ждёт ответа: ${plain}"
+  ],
+  [
+   "需要你回答",
+   "Нужен твой ответ"
+  ],
+  [
+   "桌宠对话消息",
+   "Сообщение чата с питомцем"
+  ],
+  [
+   "回车发送 · Shift + 回车换行",
+   "Enter — отправить · Shift + Enter — перенос строки"
+  ],
+  [
+   "超过 ${CHAT_MESSAGE_LIMIT} 字。原文已保留，请删减或分段发送。",
+   "Больше ${CHAT_MESSAGE_LIMIT} симв. Текст сохранён — сократи или отправь частями."
+  ],
+  [
+   "开机自启",
+   "Автозапуск"
+  ],
+  [
+   "余额 provider 定义必须是对象",
+   "Определение провайдера баланса должно быть объектом"
+  ],
+  [
+   "provider ${provider.id} 的 fetch 必须是函数",
+   "provider ${provider.id}: fetch должен быть функцией"
+  ],
+  [
+   "provider ${provider.id} 的 credential 必须是对象",
+   "provider ${provider.id}: credential должен быть объектом"
+  ],
+  [
+   "provider ${provider.id} 的 credential.ref 必须是非空字符串",
+   "provider ${provider.id}: credential.ref должен быть непустой строкой"
+  ],
+  [
+   "provider ${provider.id} 的 credential.mode 必须是 ref 或 none，收到 ${JSON.stringify(spec.mode)}",
+   "provider ${provider.id}: credential.mode должен быть ref или none, получено ${JSON.stringify(spec.mode)}"
+  ],
+  [
+   "DSH 账号",
+   "Аккаунт DSH"
+  ],
+  [
+   "余额查询超时（",
+   "Тайм-аут запроса баланса ("
+  ],
+  [
+   " 秒），请稍后重试",
+   " с), попробуйте позже"
+  ],
+  [
+   "invalid pet config: expected { pets:[{name?,id,size,sizePercent?,balanceEnabled,display,position:{corner,marginX,marginY}}] }（id 为非空字符串且去除首尾空白后唯一；sizePercent 可选，不小于 1 的数字；display 为 web/desktop/both/none 之一；可选顶层 notificationsEnabled / notifyWhenFocused / whisperImageEnabled / chatImageEnabled / chatAnimationEnabled / nameTooltipEnabled / automationSilent / trayEnabled 布尔；可选宠物布尔 whisperEnabled / workStatusEnabled / fixedEnabled）",
+   "invalid pet config: expected { pets:[{name?,id,size,sizePercent?,balanceEnabled,display,position:{corner,marginX,marginY}}] } (id — непустая строка, уникальная после обрезки пробелов; sizePercent необязателен, число не меньше 1; display — одно из web/desktop/both/none; необязательные булевы верхнего уровня notificationsEnabled / notifyWhenFocused / whisperImageEnabled / chatImageEnabled / chatAnimationEnabled / nameTooltipEnabled / automationSilent / trayEnabled; необязательные булевы питомца whisperEnabled / workStatusEnabled / fixedEnabled)"
+  ],
+  [
+   "DeepSeek 官方",
+   "DeepSeek официальный"
+  ],
+  [
+   "Comment=DSH 桌面宠物（开机自启）",
+   "Comment=DSH: настольный питомец (автозапуск)"
+  ],
+  [
+   "${label}:id:${id || \"(空)\"}",
+   "${label}:id:${id || \"(пусто)\"}"
+  ]
+ ]
+}
