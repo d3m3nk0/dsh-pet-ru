@@ -1,8 +1,36 @@
 // Patch one JavaScript bundle: translate literal bodies from the catalog.
-import { CJK, decodeBody, dictRanges, encodeBody, literals, normalise } from './scan.mjs';
+import {
+  CJK,
+  decodeBody,
+  dictRanges,
+  encodeBody,
+  lineAt,
+  lineStarts,
+  literalNodes,
+  normalise,
+} from './scan.mjs';
 
 const SKIP_BODY = new Set(['[动作:', '[图:', '上首软糖体']);
 const SKIP_FRAGMENT = ['font-family', 'ShangshouSoftCandy'];
+
+function skipped(body) {
+  return SKIP_BODY.has(body) || SKIP_FRAGMENT.some((fragment) => body.includes(fragment));
+}
+
+function insideAny(blocked, node) {
+  return blocked.some((range) => node.start >= range.start && node.end <= range.end);
+}
+
+function realLiterals(text, ranges, starts) {
+  const nodes = literalNodes(text);
+  const result = [];
+  for (const node of nodes) {
+    const line = lineAt(starts, node.start);
+    if (ranges.some(([lo, hi]) => line >= lo && line <= hi)) continue;
+    result.push(node);
+  }
+  return result;
+}
 
 /**
  * @param {string} text
@@ -11,26 +39,42 @@ const SKIP_FRAGMENT = ['font-family', 'ShangshouSoftCandy'];
  */
 export function translateBundle(text, mapping) {
   const ranges = dictRanges(text);
-  const inDict = (line) => ranges.some(([lo, hi]) => line >= lo && line <= hi);
+  const starts = lineStarts(text);
+  const nodes = realLiterals(text, ranges, starts);
   const unknown = [];
-  let replaced = 0;
-  let out = '';
-  let last = 0;
-  let line = 1;
-  let cursor = 0;
+  const chosen = [];
+  /** Chosen literals and untranslatable outer templates: skip nested nodes. */
+  const blocked = [];
 
-  for (const { start, end, quote, body } of literals(text)) {
-    line += countNewlines(text, cursor, start);
-    cursor = start;
-    if (inDict(line)) continue;
-    if (SKIP_BODY.has(body) || SKIP_FRAGMENT.some((f) => body.includes(f))) continue;
-    const ru = mapping.get(body);
-    if (ru === undefined) {
-      if (CJK.test(body)) unknown.push(body);
+  for (const node of nodes) {
+    if (insideAny(blocked, node)) continue;
+    if (!CJK.test(node.body) || skipped(node.body)) continue;
+    const ru = mapping.get(node.body);
+    if (ru !== undefined) {
+      chosen.push({ ...node, ru });
+      blocked.push(node);
       continue;
     }
-    out += text.slice(last, start + 1) + encodeBody(normalise(decodeBody(ru)), quote);
-    last = end - 1;
+    if (node.kind === 'template') {
+      // A template with CJK only inside `${...}` is not a translatable string
+      // by itself: let the scanner report/translate the nested literals.
+      if (CJK.test(node.staticText)) {
+        unknown.push(node.body);
+        blocked.push(node);
+      }
+      continue;
+    }
+    unknown.push(node.body);
+    blocked.push(node);
+  }
+
+  chosen.sort((a, b) => a.start - b.start);
+  let out = '';
+  let last = 0;
+  let replaced = 0;
+  for (const node of chosen) {
+    out += text.slice(last, node.start + 1) + encodeBody(normalise(decodeBody(node.ru)), node.quote);
+    last = node.end - 1;
     replaced += 1;
   }
   out += text.slice(last);
@@ -39,23 +83,26 @@ export function translateBundle(text, mapping) {
   return { text: out, replaced, left, unknown };
 }
 
-function countNewlines(text, from, to) {
-  let n = 0;
-  for (let i = from; i < to; i += 1) if (text.charCodeAt(i) === 10) n += 1;
-  return n;
-}
-
 /** Literal bodies that are still Chinese outside the locale dictionaries. */
 export function cjkLiterals(text) {
   const ranges = dictRanges(text);
+  const starts = lineStarts(text);
+  const nodes = realLiterals(text, ranges, starts);
   const result = [];
-  let line = 1;
-  let cursor = 0;
-  for (const { start, body } of literals(text)) {
-    line += countNewlines(text, cursor, start);
-    cursor = start;
-    const inDict = ranges.some(([lo, hi]) => line >= lo && line <= hi);
-    if (!inDict && CJK.test(body)) result.push(body);
+  const blocked = [];
+  for (const node of nodes) {
+    if (insideAny(blocked, node)) continue;
+    if (!CJK.test(node.body)) continue;
+    if (node.kind === 'template') {
+      if (CJK.test(node.staticText)) {
+        result.push(node.body);
+        blocked.push(node);
+      }
+      // Static text is clean: any Chinese left is in a nested literal.
+      continue;
+    }
+    result.push(node.body);
+    blocked.push(node);
   }
   return result;
 }

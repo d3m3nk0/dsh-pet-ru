@@ -5,7 +5,13 @@ DeepSeek Harness plugin. It patches the installed package in place: the author's
 stay untouched, only user-facing strings are translated.
 
 MIT licensed, so forking and redistribution are allowed (see [LICENSE](LICENSE)).
-Supported dsh-pet versions: **0.4.10 – 0.4.12**. Requires Node.js 18+.
+Supported dsh-pet versions: **0.4.10 – 0.4.14**. Requires Node.js 18+.
+
+Covered are the pet menu, tray, bubbles, chat panel, settings, toasts, notifications, logs and
+the new notes panel from 0.4.14 (list, search, categories, archive, Markdown editor, delete
+confirmation, empty states and relative dates). Functional lookup keys such as the Chinese
+Beaufort wind names returned by the weather API and CSS font/asset names are kept verbatim on
+purpose; they are data, not interface text.
 
 ## Install
 
@@ -28,6 +34,9 @@ Just run `node tools/apply.mjs` again — it is idempotent and keeps backups in
 `~/.dsh/dsh-pet-ru/backups/`. `node tools/apply.mjs --check` reports strings that a newer
 version added; add them to [`catalog/strings.json`](catalog/strings.json).
 
+The bundles are parsed with Acorn (vendored, MIT) rather than a hand-written scanner, so regex
+literals, comments and nested template literals never hide real UI strings from `--check`.
+
 ## Commands
 
 | Command | Purpose |
@@ -43,6 +52,7 @@ version added; add them to [`catalog/strings.json`](catalog/strings.json).
 
 * dsh-pet — © 2026 [PC2005-cloud](https://github.com/PC2005-cloud/dsh-pet), MIT.
 * Russian translation and patcher — © 2026 d3m3nk0 and contributors, MIT.
+* [Acorn](https://github.com/acornjs/acorn) parser — MIT, vendored at `tools/lib/vendor/acorn.mjs`.
 
 Not affiliated with the dsh-pet author. If upstream ships official localization, this
 repository can be archived.

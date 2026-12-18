@@ -31,13 +31,17 @@ import { cjkLiterals, translateBundle } from './lib/patch.mjs';
 const HERE = dirname(fileURLToPath(import.meta.url));
 const REPO = resolve(HERE, '..');
 const TARGET_JS = ['lib/index.js', 'lib/client.js', 'lib/chat-panel.js'];
-const SKIP_UNKNOWN = new Set(['[动作:', '[图:', '上首软糖体']);
-// The scanner is deliberately simple (it does not parse regex literals), so a
-// few "strings" it finds are really code comments spanning template literals.
-// They are counted separately and never reported as untranslated UI text.
-const CODE_FRAGMENT = /\/\*|\*\/|;\s*\n\s*[\t ]|）。\n\*/u;
-
-
+// Functional data that must stay verbatim:
+//  - `[动作:`, `[图:` are protocol markers parsed by the plugin;
+//  - the font name is an asset identifier;
+//  - the Beaufort wind names are lookup keys: the upstream weather API returns
+//    them in Chinese (`wind_power: "微风"`), and src/host/uapi.ts maps them to
+//    wind speed. Translating them would break wind parsing, they are not UI.
+const DATA_KEYS = new Set([
+  '无风', '软风', '轻风', '微风', '和风', '清风', '强风',
+  '疾风', '大风', '烈风', '狂风', '暴风', '飓风',
+]);
+const SKIP_UNKNOWN = new Set(['[动作:', '[图:', '上首软糖体', ...DATA_KEYS]);
 function parseArgs(argv) {
   const args = { mode: 'apply', plugin: null, backupDir: null, uiLocale: null, strict: false, json: false };
   for (let i = 0; i < argv.length; i += 1) {
@@ -151,8 +155,8 @@ function writeDetached(target, text) {
 function patchJsFile(rel, text, catalog, report) {
   const { text: translated, replaced, unknown } = translateBundle(text, catalog.mapping);
   const out = applyOverrides(translated, catalog.overrides);
-  const left = cjkLiterals(out).filter((body) => !SKIP_UNKNOWN.has(body) && !CODE_FRAGMENT.test(body) && !body.startsWith('工具「'));
-  const real = unknown.filter((body) => !SKIP_UNKNOWN.has(body) && !CODE_FRAGMENT.test(body) && !body.startsWith('工具「'));
+  const left = cjkLiterals(out).filter((body) => !SKIP_UNKNOWN.has(body));
+  const real = unknown.filter((body) => !SKIP_UNKNOWN.has(body));
   report.push({ file: rel, replaced, left, unknown: real });
   return out;
 }
